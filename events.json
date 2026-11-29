@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-11-28 02:07 PM PT",
-    "event_count": 845,
+    "updated_at": "2026-11-29 02:08 PM PT",
+    "event_count": 846,
     "week_count": 27,
     "weeks": [
       {
@@ -164,7 +164,7 @@
         "start": "2027-05-24",
         "end": "2027-05-30",
         "label": "May 24–30, 2027",
-        "count": 2
+        "count": 3
       }
     ],
     "source_pages": [
@@ -326,9 +326,9 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.26.html",
-        "events": 2,
+        "events": 3,
         "first_date": "2027-05-25",
-        "last_date": "2027-05-26"
+        "last_date": "2027-05-28"
       }
     ]
   },
@@ -9647,6 +9647,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
       "link": "https://concordpavilion.com/",
       "id": "4c8efbb0f58c"
+    },
+    {
+      "date": "2027-05-28",
+      "day": "Fri May 28",
+      "venue": "Rickshaw Stop",
+      "city": "San Francisco",
+      "artists": "Knives",
+      "details": "a/a $22/$25 8pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
+      "link": "https://rickshawstop.com/",
+      "id": "f196f9a9a254"
     }
   ]
 }
