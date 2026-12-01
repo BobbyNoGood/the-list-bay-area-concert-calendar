@@ -1,26 +1,26 @@
 {
   "meta": {
-    "updated_at": "2026-11-29 02:08 PM PT",
-    "event_count": 846,
+    "updated_at": "2026-11-30 09:45 PM PT",
+    "event_count": 825,
     "week_count": 27,
     "weeks": [
       {
         "start": "2026-11-23",
         "end": "2026-11-29",
         "label": "Nov 23–29, 2026",
-        "count": 38
+        "count": 9
       },
       {
         "start": "2026-11-30",
         "end": "2026-12-06",
         "label": "Nov 30–Dec 6, 2026",
-        "count": 97
+        "count": 102
       },
       {
         "start": "2026-12-07",
         "end": "2026-12-13",
         "label": "Dec 7–13, 2026",
-        "count": 91
+        "count": 93
       },
       {
         "start": "2026-12-14",
@@ -32,7 +32,7 @@
         "start": "2026-12-21",
         "end": "2026-12-27",
         "label": "Dec 21–27, 2026",
-        "count": 17
+        "count": 18
       },
       {
         "start": "2026-12-28",
@@ -98,7 +98,7 @@
         "start": "2027-03-08",
         "end": "2027-03-14",
         "label": "Mar 8–14, 2027",
-        "count": 30
+        "count": 31
       },
       {
         "start": "2027-03-15",
@@ -170,19 +170,19 @@
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 38,
-        "first_date": "2026-11-28",
+        "events": 9,
+        "first_date": "2026-11-29",
         "last_date": "2026-11-29"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.1.html",
-        "events": 97,
+        "events": 102,
         "first_date": "2026-11-30",
         "last_date": "2026-12-06"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.2.html",
-        "events": 91,
+        "events": 93,
         "first_date": "2026-12-07",
         "last_date": "2026-12-13"
       },
@@ -194,7 +194,7 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.4.html",
-        "events": 17,
+        "events": 18,
         "first_date": "2026-12-21",
         "last_date": "2026-12-27"
       },
@@ -260,7 +260,7 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.15.html",
-        "events": 30,
+        "events": 31,
         "first_date": "2027-03-09",
         "last_date": "2027-03-14"
       },
@@ -333,328 +333,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "4 Star Theater",
-      "city": "San Francisco",
-      "artists": "Stay Out, East Brothers, Try Harder",
-      "details": "a/a $15/$18 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Stay+Out+4+Star+Theater+San+Francisco+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "aa1668b7591f"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "August Hall",
-      "city": "San Francisco",
-      "artists": "Vessbroz",
-      "details": "21+ $59.85 10pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.augusthallsf.com/",
-      "id": "b23f555fa97c"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Bimbo's 365 Club",
-      "city": "San Francisco",
-      "artists": "Fleetwood Macrame (tribute)",
-      "details": "21+ $360 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://bimbos365club.com/",
-      "id": "144eb2092664"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Black Cat",
-      "city": "San Francisco",
-      "artists": "Eric Wyatt",
-      "details": "21+ $40 7pm and 9:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://blackcatsf.com/",
-      "id": "f64b28516847"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Blue Lagoon",
-      "city": "Santa Cruz",
-      "artists": "Fux, Rumble Steelskin, Sin Luto",
-      "details": "21+ free 9pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Fux+Blue+Lagoon+Santa+Cruz+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "98d57adc5d75"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Boom Boom Room",
-      "city": "San Francisco",
-      "artists": "Starchildjr., Groove Allegiance Funk Collective",
-      "details": "21+ $15 8pm/9:30pm til 2am",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Starchildjr.+Boom+Boom+Room+San+Francisco+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "2a6989333797"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Bottom of the Hill",
-      "city": "San Francisco",
-      "artists": "Inciters, A-100's, Txe Fit, dj Dion Garcia",
-      "details": "21+ $20 8pm/8:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.bottomofthehill.com/",
-      "id": "dc46737c42bd"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Catalyst",
-      "city": "Santa Cruz",
-      "artists": "Don Carlos, Junior Toots, Pacific Roots",
-      "details": "16+ $57.78 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://catalystclub.com/",
-      "id": "65d5468b5ac7"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Chapel",
-      "city": "San Francisco",
-      "artists": "Petty Theft (tribute)",
-      "details": "a/a $25/$27 8pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://thechapelsf.com/",
-      "id": "ed6da1a1c9f6"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Cornerstone",
-      "city": "Berkeley",
-      "artists": "Babe Haven",
-      "details": "a/a 8pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://cornerstoneberkeley.com/",
-      "id": "6876fb181bba"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Crepe Place",
-      "city": "Santa Cruz",
-      "artists": "Crap, Placate, Repetive Behavior",
-      "details": "a/a $10 9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://crepeplace.com/",
-      "id": "aac062513fbf"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Fillmore",
-      "city": "San Francisco",
-      "artists": "Jackie Greene",
-      "details": "a/a 8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://thefillmore.com/",
-      "id": "b08952429144"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Great American Music Hall",
-      "city": "San Francisco",
-      "artists": "Zepparella (tribute)",
-      "details": "a/a $22/$25 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://gamh.com/",
-      "id": "9870a0531fb5"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Hopmonk",
-      "city": "Novato",
-      "artists": "Willy Tea Taylor, Cassandra Lewis, Rita Taylor",
-      "details": "21+ $27.06 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Willy+Tea+Taylor+Hopmonk+Novato+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "93d140cdfccd"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Hotel Utah",
-      "city": "San Francisco",
-      "artists": "Shot Of Grace, Injex, Metal Finger",
-      "details": "21+ $12/$15 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://hotelutah.com/",
-      "id": "2c2c0e8cb63d"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "SF Independent",
-      "city": "San Francisco",
-      "artists": "Oden & Fatzo, Dwata",
-      "details": "21+ $37.62 8:30pm/9pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theindependentsf.com/",
-      "id": "658643851290"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Ivy Room",
-      "city": "Albany",
-      "artists": "Midlife On Mars (covers), Secondhand",
-      "details": "21+ $18.33/$20 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://ivyroom.com/",
-      "id": "98a33b1fe3aa"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Knockout",
-      "city": "San Francisco",
-      "artists": "Kink Bug, Lost Puppy Forever, Catherine Denuvaring",
-      "details": "21+ $5 5pm/6pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theknockoutsf.com/",
-      "id": "58c43a4d135f"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Knockout",
-      "city": "San Francisco",
-      "artists": "Unity, Edgar, Beatcuntz, Pork Belly",
-      "details": "21+ $15/$17 8pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theknockoutsf.com/",
-      "id": "8b8140e12847"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Luther Burbank Center",
-      "city": "Santa Rosa",
-      "artists": "Tower Of Power",
-      "details": "a/a 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Tower+Of+Power+Luther+Burbank+Center+Santa+Rosa+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "52f0feb1f2b0"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Neck Of The Woods",
-      "city": "San Francisco",
-      "artists": "Thus Spoke Zarathustra, Destroy All Humans, What I Bleed Is Yours, Fall Of The King",
-      "details": "a/a $20 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Thus+Spoke+Zarathustra+Neck+Of+The+Woods+San+Francisco+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "286e3665fcf7"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "On Broadway at Mabuhay Gardens",
-      "city": "San Francisco",
-      "artists": "Physique, Twompsax, Tension, dj Weepingwillowtree, dj Bunny Bex, Host Kochina Rude",
-      "details": "a/a free",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Physique+On+Broadway+at+Mabuhay+Gardens+San+Francisco+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "af0447a8b976"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Phoenix Theater",
-      "city": "Petaluma",
-      "artists": "Scribe, R50 (tribute",
-      "details": "a/a $25.90 7:30pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.thephoenixtheater.com/",
-      "id": "0bde2c607992"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Regency Ballroom",
-      "city": "San Francisco",
-      "artists": "Devault",
-      "details": "18+ 8pm/9pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.theregencyballroom.com/",
-      "id": "2bb2f1c4d020"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Sandbar",
-      "city": "Capitola",
-      "artists": "Curb Creeps, Devils Sliders, RS2 Solid Sound, No Potential",
-      "details": "21+ $10 8pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "211 Esplande",
-      "link": "https://www.google.com/search?q=Curb+Creeps+Sandbar+Capitola+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "d8934ddc56e6"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Stay Gold Deli",
-      "city": "Oakland",
-      "artists": "Loud Graves, Damage Party, Silent Cities, Micah Schnabel & Vanessa Jean Specman",
-      "details": "a/a donation 7pm (benefit for Harley Evans)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://staygolddeli.com/",
-      "id": "7fa8a91de78e"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Ugra Deva Loka",
-      "city": "Oakland",
-      "artists": "Clearance, Gabi Losoney, Scans",
-      "details": "a/a $10 7:30pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "1035 22nd Ave Unit 14",
-      "link": "https://www.google.com/search?q=Clearance+Ugra+Deva+Loka+Oakland+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "49359e9ce0c5"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Vacaville Vets Hall",
-      "city": "Vacaville",
-      "artists": "Secret Society, Keys To The City, 2 Birds 40 Rounds, Where Angels Fear To Tread, Despire",
-      "details": "a/a $15 6:30pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "549 Merhcant Street",
-      "link": "https://www.google.com/search?q=Secret+Society+Vacaville+Vets+Hall+Vacaville+Sat+Nov+28+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "4934168e6e35"
-    },
-    {
-      "date": "2026-11-28",
-      "day": "Sat Nov 28",
-      "venue": "Chase Center",
-      "city": "San Francisco",
-      "artists": "Journey",
-      "details": "a/a $59+ 6pm/7:30pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.chasecenter.com/",
-      "id": "f5a180cbce0d"
-    },
     {
       "date": "2026-11-29",
       "day": "Sun Nov 29",
@@ -918,6 +596,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://crepeplace.com/",
       "id": "8185b302f64e"
+    },
+    {
+      "date": "2026-12-02",
+      "day": "Wed Dec 2",
+      "venue": "DNA Lounge",
+      "city": "San Francisco",
+      "artists": "Silent Civilian, A-Block, Infinite Sleep",
+      "details": "a/a $23/$32 7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://www.dnalounge.com/",
+      "id": "63fb8e7833da"
     },
     {
       "date": "2026-12-02",
@@ -1241,6 +930,18 @@
     {
       "date": "2026-12-04",
       "day": "Fri Dec 4",
+      "venue": "Oakland Event Center",
+      "city": "Oakland",
+      "artists": "Ritual, Blu Egyptian",
+      "details": "21+ $25 9pm til 2am",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "address": "1500 Broadway",
+      "link": "https://www.google.com/search?q=Ritual+Oakland+Event+Center+Oakland+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "56d24b54d26e"
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Fri Dec 4",
       "venue": "Richmond Planetarium",
       "city": "Richmond",
       "artists": "Chlorine, Stranger Than, Losing Streak",
@@ -1396,6 +1097,17 @@
     {
       "date": "2026-12-05",
       "day": "Sat Dec 5",
+      "venue": "DNA Lounge",
+      "city": "San Francisco",
+      "artists": "Exhumed, Jarhead Fertilizer, Savage Master, Molder",
+      "details": "a/a $25/$36 8:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://www.dnalounge.com/",
+      "id": "b1820d4653b8"
+    },
+    {
+      "date": "2026-12-05",
+      "day": "Sat Dec 5",
       "venue": "Faction Brewing",
       "city": "Alameda",
       "artists": "sackerson, Psycotic Pineapple, Surf Monster, Pollo Del Mar, Knights Of Molinot, vendors",
@@ -1409,7 +1121,7 @@
       "day": "Sat Dec 5",
       "venue": "Fireside Lounge",
       "city": "Alameda",
-      "artists": "Okamoniks, Wayne De La Cruz, Solo Organ, Headboggle, C.J. Briggs, djs",
+      "artists": "Okamoniks, Greyhound Playboys, Solo Organ, C.J. Briggs, Headboggle, djs",
       "details": "21+ 5pm",
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://www.google.com/search?q=Okamoniks+Fireside+Lounge+Alameda+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
@@ -1514,6 +1226,18 @@
       "address": "1840 Haight Street",
       "link": "https://www.google.com/search?q=Superbloom+O%27Reilly%27s+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "20e47f0b3862"
+    },
+    {
+      "date": "2026-12-05",
+      "day": "Sat Dec 5",
+      "venue": "Oakland Event Center",
+      "city": "Oakland",
+      "artists": "Plush Motel",
+      "details": "21+ $25 9pm til 2am",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "address": "1500 Broadway",
+      "link": "https://www.google.com/search?q=Plush+Motel+Oakland+Event+Center+Oakland+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "083e4ef4c067"
     },
     {
       "date": "2026-12-05",
@@ -2289,6 +2013,17 @@
     {
       "date": "2026-12-11",
       "day": "Fri Dec 11",
+      "venue": "DNA Lounge",
+      "city": "San Francisco",
+      "artists": "Dread Crew Of Oddwood, War Troll, Shark In The Water",
+      "details": "a/a $20/$28 7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://www.dnalounge.com/",
+      "id": "7258bd82a0ad"
+    },
+    {
+      "date": "2026-12-11",
+      "day": "Fri Dec 11",
       "venue": "Fillmore",
       "city": "San Francisco",
       "artists": "Jorma Kaukonen",
@@ -2771,6 +2506,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
       "link": "https://gamh.com/",
       "id": "9bd6b33c0ee7"
+    },
+    {
+      "date": "2026-12-13",
+      "day": "Sun Dec 13",
+      "venue": "Hopmonk",
+      "city": "Novato",
+      "artists": "Spike Sikes, Soul Section, Pardon The Interruption",
+      "details": "a/a 3pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://www.google.com/search?q=Spike+Sikes+Hopmonk+Novato+Sun+Dec+13+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "84f41ef6ea77"
     },
     {
       "date": "2026-12-13",
@@ -3688,6 +3434,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
       "link": "https://www.bottomofthehill.com/",
       "id": "57f1c51a0853"
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue Dec 22",
+      "venue": "Brick and Mortar",
+      "city": "San Francisco",
+      "artists": "Send Help, Ortoliths, Torpedo Wharf",
+      "details": "a/a (under 21 plus $5) ^",
+      "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
+      "link": "https://www.brickandmortarmusic.com/",
+      "id": "9d624dfd4e5c"
     },
     {
       "date": "2026-12-22",
@@ -7553,6 +7310,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.15.html",
       "link": "https://www.augusthallsf.com/",
       "id": "5f762875fa6b"
+    },
+    {
+      "date": "2027-03-13",
+      "day": "Sat Mar 13",
+      "venue": "Cornerstone",
+      "city": "Berkeley",
+      "artists": "Cursive, Smidley",
+      "details": "a/a $39.11 ($49.41 balcony)",
+      "source": "http://www.foopee.com/punk/the-list/by-date.15.html",
+      "link": "https://cornerstoneberkeley.com/",
+      "id": "cf56e0c82611"
     },
     {
       "date": "2027-03-13",
