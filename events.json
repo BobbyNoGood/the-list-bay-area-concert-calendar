@@ -1,50 +1,50 @@
 {
   "meta": {
-    "updated_at": "2026-12-04 02:29 PM PT",
-    "event_count": 851,
+    "updated_at": "2026-12-05 02:17 PM PT",
+    "event_count": 875,
     "week_count": 27,
     "weeks": [
       {
         "start": "2026-11-30",
         "end": "2026-12-06",
         "label": "Nov 30–Dec 6, 2026",
-        "count": 78
+        "count": 59
       },
       {
         "start": "2026-12-07",
         "end": "2026-12-13",
         "label": "Dec 7–13, 2026",
-        "count": 104
+        "count": 110
       },
       {
         "start": "2026-12-14",
         "end": "2026-12-20",
         "label": "Dec 14–20, 2026",
-        "count": 85
+        "count": 89
       },
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
         "label": "Dec 21–27, 2026",
-        "count": 19
+        "count": 21
       },
       {
         "start": "2026-12-28",
         "end": "2027-01-03",
         "label": "Dec 28, 2026–Jan 3, 2027",
-        "count": 31
+        "count": 34
       },
       {
         "start": "2027-01-04",
         "end": "2027-01-10",
         "label": "Jan 4–10, 2027",
-        "count": 21
+        "count": 22
       },
       {
         "start": "2027-01-11",
         "end": "2027-01-17",
         "label": "Jan 11–17, 2027",
-        "count": 45
+        "count": 47
       },
       {
         "start": "2027-01-18",
@@ -56,7 +56,7 @@
         "start": "2027-01-25",
         "end": "2027-01-31",
         "label": "Jan 25–31, 2027",
-        "count": 39
+        "count": 41
       },
       {
         "start": "2027-02-01",
@@ -68,13 +68,13 @@
         "start": "2027-02-08",
         "end": "2027-02-14",
         "label": "Feb 8–14, 2027",
-        "count": 42
+        "count": 43
       },
       {
         "start": "2027-02-15",
         "end": "2027-02-21",
         "label": "Feb 15–21, 2027",
-        "count": 25
+        "count": 28
       },
       {
         "start": "2027-02-22",
@@ -86,13 +86,13 @@
         "start": "2027-03-01",
         "end": "2027-03-07",
         "label": "Mar 1–7, 2027",
-        "count": 31
+        "count": 33
       },
       {
         "start": "2027-03-08",
         "end": "2027-03-14",
         "label": "Mar 8–14, 2027",
-        "count": 32
+        "count": 34
       },
       {
         "start": "2027-03-15",
@@ -104,19 +104,19 @@
         "start": "2027-03-22",
         "end": "2027-03-28",
         "label": "Mar 22–28, 2027",
-        "count": 29
+        "count": 30
       },
       {
         "start": "2027-03-29",
         "end": "2027-04-04",
         "label": "Mar 29–Apr 4, 2027",
-        "count": 15
+        "count": 21
       },
       {
         "start": "2027-04-05",
         "end": "2027-04-11",
         "label": "Apr 5–11, 2027",
-        "count": 23
+        "count": 25
       },
       {
         "start": "2027-04-12",
@@ -128,13 +128,13 @@
         "start": "2027-04-19",
         "end": "2027-04-25",
         "label": "Apr 19–25, 2027",
-        "count": 16
+        "count": 17
       },
       {
         "start": "2027-04-26",
         "end": "2027-05-02",
         "label": "Apr 26–May 2, 2027",
-        "count": 15
+        "count": 16
       },
       {
         "start": "2027-05-03",
@@ -146,13 +146,13 @@
         "start": "2027-05-10",
         "end": "2027-05-16",
         "label": "May 10–16, 2027",
-        "count": 21
+        "count": 23
       },
       {
         "start": "2027-05-17",
         "end": "2027-05-23",
         "label": "May 17–23, 2027",
-        "count": 13
+        "count": 15
       },
       {
         "start": "2027-05-24",
@@ -170,43 +170,43 @@
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 78,
-        "first_date": "2026-12-04",
+        "events": 59,
+        "first_date": "2026-12-05",
         "last_date": "2026-12-06"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.1.html",
-        "events": 104,
+        "events": 110,
         "first_date": "2026-12-07",
         "last_date": "2026-12-13"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.2.html",
-        "events": 85,
+        "events": 89,
         "first_date": "2026-12-14",
         "last_date": "2026-12-20"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.3.html",
-        "events": 19,
+        "events": 21,
         "first_date": "2026-12-21",
         "last_date": "2026-12-27"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.4.html",
-        "events": 31,
+        "events": 34,
         "first_date": "2026-12-28",
         "last_date": "2027-01-03"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.5.html",
-        "events": 21,
+        "events": 22,
         "first_date": "2027-01-06",
         "last_date": "2027-01-10"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.6.html",
-        "events": 45,
+        "events": 47,
         "first_date": "2027-01-11",
         "last_date": "2027-01-17"
       },
@@ -218,7 +218,7 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.8.html",
-        "events": 39,
+        "events": 41,
         "first_date": "2027-01-25",
         "last_date": "2027-01-31"
       },
@@ -230,13 +230,13 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.10.html",
-        "events": 42,
+        "events": 43,
         "first_date": "2027-02-08",
         "last_date": "2027-02-14"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.11.html",
-        "events": 25,
+        "events": 29,
         "first_date": "2027-02-16",
         "last_date": "2027-02-21"
       },
@@ -248,13 +248,13 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.13.html",
-        "events": 31,
+        "events": 33,
         "first_date": "2027-03-01",
         "last_date": "2027-03-07"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.14.html",
-        "events": 32,
+        "events": 34,
         "first_date": "2027-03-09",
         "last_date": "2027-03-14"
       },
@@ -266,19 +266,19 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.16.html",
-        "events": 29,
+        "events": 30,
         "first_date": "2027-03-22",
         "last_date": "2027-03-28"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.17.html",
-        "events": 15,
-        "first_date": "2027-03-30",
+        "events": 21,
+        "first_date": "2027-03-29",
         "last_date": "2027-04-04"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.18.html",
-        "events": 23,
+        "events": 25,
         "first_date": "2027-04-05",
         "last_date": "2027-04-11"
       },
@@ -290,13 +290,13 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.20.html",
-        "events": 16,
+        "events": 17,
         "first_date": "2027-04-19",
         "last_date": "2027-04-25"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.21.html",
-        "events": 15,
+        "events": 16,
         "first_date": "2027-04-26",
         "last_date": "2027-05-02"
       },
@@ -308,15 +308,15 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.23.html",
-        "events": 21,
+        "events": 23,
         "first_date": "2027-05-10",
         "last_date": "2027-05-16"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.24.html",
-        "events": 13,
+        "events": 15,
         "first_date": "2027-05-17",
-        "last_date": "2027-05-22"
+        "last_date": "2027-05-23"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.25.html",
@@ -334,228 +334,6 @@
   },
   "events": [
     {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "276 Golden Gate Avenue",
-      "city": "San Francisco",
-      "artists": "Spectre, Gallery, La Isla Electronica",
-      "details": "a/a $10 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Spectre+276+Golden+Gate+Avenue+San+Francisco+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "c836296d0f62"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "924 Gilman Street",
-      "city": "Berkeley",
-      "artists": "First Day Back",
-      "details": "a/a $20/$25 6:30pm/7:30pm (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.924gilman.org/",
-      "id": "0cd7459e968f"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Oakland Arena",
-      "city": "Oakland",
-      "artists": "John Summit, Cassian, Mesto",
-      "details": "a/a (18+ recommended) $68.85+ 7pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://oaklandarena.com/",
-      "id": "598d9455ecf6"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Bottom of the Hill",
-      "city": "San Francisco",
-      "artists": "Ultra Q (ex Mt. Eddy), Cross Stitch",
-      "details": "a/a $22/$25 7pm/8pm @ (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.bottomofthehill.com/",
-      "id": "01c89d35eeaf"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "DNA Lounge",
-      "city": "San Francisco",
-      "artists": "Hyperdrive Kittens, Graveshadow, Union Jack & The Rippers, Iron Maidens",
-      "details": "a/a 6pm/6:30pm til 10pm (Danny Shipmans Birthday",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.dnalounge.com/",
-      "id": "95a1b03ce9b6"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Fox Theater Oakland",
-      "city": "Oakland",
-      "artists": "String Cheese Incident",
-      "details": "a/a $88.45 ($154.25 2 day ticket) 7pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://thefoxoakland.com/",
-      "id": "0db5d3860d6a"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Hotel Utah",
-      "city": "San Francisco",
-      "artists": "Midlife Riot, Paradise Inferno",
-      "details": "21+ $12/$15 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://hotelutah.com/",
-      "id": "13c88f8942ec"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "SF Independent",
-      "city": "San Francisco",
-      "artists": "Nirosta Steel, John Errol",
-      "details": "21+ $34.01 8:30pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theindependentsf.com/",
-      "id": "b6c1d01500c9"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Ivy Room",
-      "city": "Albany",
-      "artists": "Pendletons, Blunt Force Karma, System 86, Hell Bound Pound",
-      "details": "21+ $13 7pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://ivyroom.com/",
-      "id": "42b5db05d627"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Jury Room",
-      "city": "Santa Cruz",
-      "artists": "Sweet Dendro, Clitflicker, Beast",
-      "details": "21+ $10 9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Sweet+Dendro+Jury+Room+Santa+Cruz+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "3a61fd0ad465"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Neck Of The Woods",
-      "city": "San Francisco",
-      "artists": "Buzzed Lightbeer, Bloodsugar, Leer, For Horses",
-      "details": "a/a $15 7:30pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Buzzed+Lightbeer+Neck+Of+The+Woods+San+Francisco+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "326717b41767"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Oakland Event Center",
-      "city": "Oakland",
-      "artists": "Ritual, Blu Egyptian",
-      "details": "21+ $25 9pm til 2am",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "1500 Broadway",
-      "link": "https://www.google.com/search?q=Ritual+Oakland+Event+Center+Oakland+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "56d24b54d26e"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Richmond Planetarium",
-      "city": "Richmond",
-      "artists": "Chlorine, Stranger Than, Losing Streak",
-      "details": "a/a $12/$15 6:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Chlorine+Richmond+Planetarium+Richmond+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "19648e019c99"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Rickshaw Stop",
-      "city": "San Francisco",
-      "artists": "Niko Rubio, Olivia C Dacal",
-      "details": "a/a $20/$24 8pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://rickshawstop.com/",
-      "id": "2f253eafb5d3"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Sakura",
-      "city": "Oakland",
-      "artists": "Cutting The Elephant, Parting Gift, Mox, Christina's Trip, Heavy Lifter",
-      "details": "a/a $10 5:30pm/6pm (acoustic sets)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "336 12th Street",
-      "link": "https://www.google.com/search?q=Cutting+The+Elephant+Sakura+Oakland+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "c37b33e22d73"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "San Jose Civic Center",
-      "city": "San Jose",
-      "artists": "Mannheim Steamroller",
-      "details": "5+ 8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://sanjosetheaters.org/theaters/san-jose-civic/",
-      "id": "a46f685ec280"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Stay Gold Deli",
-      "city": "Oakland",
-      "artists": "Bombshell, Creepy Crawlies, Mugslug, Punked Out Pretty, Pinoles, Bliss",
-      "details": "a/a $10 6pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://staygolddeli.com/",
-      "id": "0f5dbaf9a824"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "UC Theater",
-      "city": "Berkeley",
-      "artists": "Amorphis & Insomnium, Hinayana",
-      "details": "a/a $30 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://uctheatre.net/",
-      "id": "1dfd0e4328ae"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "Up the Creek Records",
-      "city": "Walnut Creek",
-      "artists": "Supergutter, Louiza",
-      "details": "a/a $15 6pm til 9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Supergutter+Up+the+Creek+Records+Walnut+Creek+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "443112642d81"
-    },
-    {
-      "date": "2026-12-04",
-      "day": "Fri Dec 4",
-      "venue": "a House",
-      "city": "Oakland",
-      "artists": "Kill The Wolf, Rapture Girls, Girlchow, Perellmother",
-      "details": "a/a $10 7pm/7:30pm (message bands for location)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Kill+The+Wolf+a+House+Oakland+Fri+Dec+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "d75e3f43d3c7"
-    },
-    {
       "date": "2026-12-05",
       "day": "Sat Dec 5",
       "venue": "4 Star Theater",
@@ -571,7 +349,7 @@
       "day": "Sat Dec 5",
       "venue": "924 Gilman Street",
       "city": "Berkeley",
-      "artists": "First Day Back",
+      "artists": "First Day Back, Punxsutawney",
       "details": "a/a $20/$25 6:30pm/7:30pm (sold out)",
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://www.924gilman.org/",
@@ -703,6 +481,17 @@
     {
       "date": "2026-12-05",
       "day": "Sat Dec 5",
+      "venue": "Fillmore",
+      "city": "San Francisco",
+      "artists": "Rex Foundaton Benefit",
+      "details": "a/a $125 7pm/8pm #",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://thefillmore.com/",
+      "id": "d68e69e80ca7"
+    },
+    {
+      "date": "2026-12-05",
+      "day": "Sat Dec 5",
       "venue": "Fireside Lounge",
       "city": "Alameda",
       "artists": "Okamoniks, Greyhound Playboys, Solo Organ, C.J. Briggs, Headboggle, djs",
@@ -814,6 +603,17 @@
     {
       "date": "2026-12-05",
       "day": "Sat Dec 5",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Transient, Quincallero, Scott Arford, dj Pinch-I-Lesli",
+      "details": "21+ $10 5pm/6pm til 9pm (early show)",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "f493f76b5d6f"
+    },
+    {
+      "date": "2026-12-05",
+      "day": "Sat Dec 5",
       "venue": "The Masonic",
       "city": "San Francisco",
       "artists": "Trivium, In Flames, Orbit Culture, Frozen Soul",
@@ -874,7 +674,7 @@
       "day": "Sat Dec 5",
       "venue": "Phoenix Theater",
       "city": "Petaluma",
-      "artists": "Toast Machine",
+      "artists": "Toast Machine, Coffin Hunters, Punked Out Pretty",
       "details": "a/a $15.49 7:30pm/8pm (122nd Birthday)",
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://www.thephoenixtheater.com/",
@@ -1084,11 +884,11 @@
       "day": "Sun Dec 6",
       "venue": "Great American Music Hall",
       "city": "San Francisco",
-      "artists": "Zorn, Medeski, Lombardo",
-      "details": "a/a $40/$55 ($20 students - $99 balcony) 3pm/4pm",
+      "artists": "POSTPONED: Zorn, Medeski, Lombardo",
+      "details": "(now march 14th)",
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://gamh.com/",
-      "id": "ffd39dae0641"
+      "id": "0773dd0cb2f3"
     },
     {
       "date": "2026-12-06",
@@ -1313,6 +1113,17 @@
     {
       "date": "2026-12-08",
       "day": "Tue Dec 8",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Rent Ramus' Lords Of Outland, Tri-Cornered Tent Show, Yam, Nihil Communications",
+      "details": "21+ $10 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "f9652d4f2d3c"
+    },
+    {
+      "date": "2026-12-08",
+      "day": "Tue Dec 8",
       "venue": "Moe's Alley",
       "city": "Santa Cruz",
       "artists": "Buck Meek, Kisser",
@@ -1420,6 +1231,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://ivyroom.com/",
       "id": "9b98d7de85fe"
+    },
+    {
+      "date": "2026-12-09",
+      "day": "Wed Dec 9",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Los Meteors, Primo Party, Half Send",
+      "details": "21+ $15 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "d3933bc8f900"
     },
     {
       "date": "2026-12-09",
@@ -1607,6 +1429,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://www.google.com/search?q=Early+Mood+Jury+Room+Santa+Cruz+Thu+Dec+10+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "f05329f9901d"
+    },
+    {
+      "date": "2026-12-10",
+      "day": "Thu Dec 10",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Wife, Drugs, Kestrel, Meadow",
+      "details": "21+ $10 8pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "8994d50a4ffd"
     },
     {
       "date": "2026-12-10",
@@ -1842,6 +1675,17 @@
     {
       "date": "2026-12-11",
       "day": "Fri Dec 11",
+      "venue": "Phoenix Theater",
+      "city": "Petaluma",
+      "artists": "Monsrock, Ramuun, Keith Ledger, Sydequest, Los Tones, dj Teru da Funk Jester",
+      "details": "a/a $15.49 7:30pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://www.thephoenixtheater.com/",
+      "id": "2798dac42e24"
+    },
+    {
+      "date": "2026-12-11",
+      "day": "Fri Dec 11",
       "venue": "Rickshaw Stop",
       "city": "San Francisco",
       "artists": "Graham Hunt, 9Million, Bed Bug Guru, Seltzer",
@@ -1867,7 +1711,7 @@
       "venue": "Ritz",
       "city": "San Jose",
       "artists": "Slackers, Monkey, Hellas",
-      "details": "a/a $31 7pm",
+      "details": "a/a $31/$36 7pm",
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://theritzsanjose.com/",
       "id": "c74afad9ccb2"
@@ -2065,6 +1909,17 @@
     {
       "date": "2026-12-12",
       "day": "Sat Dec 12",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Yama Uba, Spiral Teeth, Skoto",
+      "details": "21+ $10 5pm/6pm til 9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "883ac10ed912"
+    },
+    {
+      "date": "2026-12-12",
+      "day": "Sat Dec 12",
       "venue": "O'Reilly's",
       "city": "San Francisco",
       "artists": "Spongebath, Above The Embers, Black Gold Sun, Agony Aunts",
@@ -2135,7 +1990,7 @@
       "venue": "Ritz",
       "city": "San Jose",
       "artists": "Suicide Silence, Emmure, AngelMaker Synestia",
-      "details": "a/a $39.32 6pm @",
+      "details": "a/a $32.50/$37.50 6pm @",
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://theritzsanjose.com/",
       "id": "15f708fb9e17"
@@ -2255,7 +2110,7 @@
       "day": "Sun Dec 13",
       "venue": "Great American Music Hall",
       "city": "San Francisco",
-      "artists": "Matt Hansen",
+      "artists": "Matt Hansen, Ashley Singh",
       "details": "21+ $25/$27/$30 ($85+ vip) 7pm/8pm",
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://gamh.com/",
@@ -2297,6 +2152,17 @@
     {
       "date": "2026-12-13",
       "day": "Sun Dec 13",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Erik Wilson, Strawberry Panic, Unevicted, Pillogirl",
+      "details": "21+ $10 5pm/6pm til 9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "8e62c38e8e13"
+    },
+    {
+      "date": "2026-12-13",
+      "day": "Sun Dec 13",
       "venue": "Moe's Alley",
       "city": "Santa Cruz",
       "artists": "Long Beach Dub Allstars, Man Like Devin",
@@ -2311,7 +2177,7 @@
       "venue": "Ritz",
       "city": "San Jose",
       "artists": "Punk Rock flea market",
-      "details": "?/?",
+      "details": "?/? $10 noon to 6pm",
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://theritzsanjose.com/",
       "id": "56694669e350"
@@ -2441,6 +2307,17 @@
     {
       "date": "2026-12-15",
       "day": "Tue Dec 15",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Minnie Pastrami (album release), Hollow Minds (acoustic), Sapphic Boi, Common Relics",
+      "details": "21+ $10 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "90f7bb59c950"
+    },
+    {
+      "date": "2026-12-15",
+      "day": "Tue Dec 15",
       "venue": "Rickshaw Stop",
       "city": "San Francisco",
       "artists": "Ruby Haunt, VHS Ghost, ZZ",
@@ -2558,6 +2435,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
       "link": "https://ivyroom.com/",
       "id": "ae0ab9ea6e4e"
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wed Dec 16",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Simonoto With The Celestial Hotties, Amanda Magana, Nathan X Moody, Freeeze",
+      "details": "21+ $10 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "b3db0df4df1a"
     },
     {
       "date": "2026-12-17",
@@ -3059,6 +2947,17 @@
     {
       "date": "2026-12-19",
       "day": "Sat Dec 19",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Party Force, Radio Revolt, Clencher",
+      "details": "21+ free 4pm/5pm til 9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "023b13a91abf"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat Dec 19",
       "venue": "Mabuhay Gardens",
       "city": "San Francisco",
       "artists": "Vio-Lence, Plague Ritual",
@@ -3151,7 +3050,7 @@
       "venue": "Chapel",
       "city": "San Francisco",
       "artists": "Ramones X, Living Eyes",
-      "details": "a/a 7:30pm/8:30pm",
+      "details": "a/a 7:30pm/8:30pm $",
       "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
       "link": "https://thechapelsf.com/",
       "id": "5fc56b118316"
@@ -3222,6 +3121,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
       "link": "https://ivyroom.com/",
       "id": "67022828b6bd"
+    },
+    {
+      "date": "2026-12-20",
+      "day": "Sun Dec 20",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Feather Dusters, Now",
+      "details": "21+ $10 5pm/6pm til 9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "b756f1b4314b"
     },
     {
       "date": "2026-12-20",
@@ -3315,6 +3225,17 @@
     {
       "date": "2026-12-22",
       "day": "Tue Dec 22",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Kim Font, Ringlet, Bad Decade, Chess",
+      "details": "21+ $10 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.3.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "338c8b0d9e09"
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue Dec 22",
       "venue": "San Jose Civic Center",
       "city": "San Jose",
       "artists": "Dave Koz & Friends",
@@ -3388,6 +3309,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.3.html",
       "link": "https://gamh.com/",
       "id": "4e7967c60d41"
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Fri Dec 25",
+      "venue": "Knockout",
+      "city": "San Francisco",
+      "artists": "Temple Beautiful Band, Charm World, Suicide Queen, Stoo Odom, Myles Boisen, Hello Skinny, Theremin Barney, dj K-Rob, mc Karla LaVey",
+      "details": "21+ $13 8pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.3.html",
+      "link": "https://theknockoutsf.com/",
+      "id": "c53ef1bf7928"
     },
     {
       "date": "2026-12-26",
@@ -3690,6 +3622,17 @@
     {
       "date": "2026-12-31",
       "day": "Thu Dec 31",
+      "venue": "Great American Music Hall",
+      "city": "San Francisco",
+      "artists": "Gasolina Reggaeton Party",
+      "details": "18+ $18/$20/$25/$27 9pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
+      "link": "https://gamh.com/",
+      "id": "7a0aa9c56bed"
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu Dec 31",
       "venue": "SF Independent",
       "city": "San Francisco",
       "artists": "Thievery Corporation",
@@ -3708,6 +3651,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
       "link": "https://ivyroom.com/",
       "id": "0b05701c77b0"
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thu Dec 31",
+      "venue": "Ritz",
+      "city": "San Jose",
+      "artists": "Emo Night Tour",
+      "details": "21+ $25.73 9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
+      "link": "https://theritzsanjose.com/",
+      "id": "834caa7747a7"
     },
     {
       "date": "2026-12-31",
@@ -3785,6 +3739,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
       "link": "https://thechapelsf.com/",
       "id": "0db7480ff3d7"
+    },
+    {
+      "date": "2027-01-02",
+      "day": "Sat Jan 2",
+      "venue": "Great American Music Hall",
+      "city": "San Francisco",
+      "artists": "Grehound, POS, Civic Joy Fucks, Blood Compact, Godstomper",
+      "details": "a/a $17.70/$15 7pm/7:30pm @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
+      "link": "https://gamh.com/",
+      "id": "aa3ec5bf52f1"
     },
     {
       "date": "2027-01-02",
@@ -3983,6 +3948,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.5.html",
       "link": "https://ivyroom.com/",
       "id": "3332a0fe8925"
+    },
+    {
+      "date": "2027-01-09",
+      "day": "Sat Jan 9",
+      "venue": "Napa Music Hall",
+      "city": "Napa",
+      "artists": "Noah Kahan, Hozier, Mumford & Sons, Lumineers, Mt. Joy, Head and the Heart, Of Monsters and Men, Vance Joy, Edward Sharpe & The Magnetic Zeros, Fleet Foxes, Nathaniel Rateliff & The Night Sweats, Sam Fender, George Ezra, Gigi Perez, James Bay, Caamp, Lord Huron, Kaleo, Chance PeÃ±a, Oh Hellos, Phillip Phillips",
+      "details": "18+ 8:30pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.5.html",
+      "link": "https://www.google.com/search?q=Noah+Kahan+Napa+Music+Hall+Napa+Sat+Jan+9+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "d7420988cc2c"
     },
     {
       "date": "2027-01-09",
@@ -4274,6 +4250,17 @@
     {
       "date": "2027-01-15",
       "day": "Fri Jan 15",
+      "venue": "Phoenix Theater",
+      "city": "Petaluma",
+      "artists": "Phoenix Pro Wrestling",
+      "details": "a/a $25.90 ($13.43 12 and under) 7:30pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.6.html",
+      "link": "https://www.thephoenixtheater.com/",
+      "id": "e5529d445f78"
+    },
+    {
+      "date": "2027-01-15",
+      "day": "Fri Jan 15",
       "venue": "Regency Ballroom",
       "city": "San Francisco",
       "artists": "MPH",
@@ -4309,7 +4296,7 @@
       "day": "Sat Jan 16",
       "venue": "924 Gilman Street",
       "city": "Berkeley",
-      "artists": "Addalemon, Bloodsugar, Say It Backwards",
+      "artists": "Addalemon, Bloodsugar, Say It Backwards, Punked Out Pretty",
       "details": "a/a 7pm @",
       "source": "http://www.foopee.com/punk/the-list/by-date.6.html",
       "link": "https://www.924gilman.org/",
@@ -4436,6 +4423,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.6.html",
       "link": "https://theestorkclub.com/",
       "id": "ab151814d8cd"
+    },
+    {
+      "date": "2027-01-16",
+      "day": "Sat Jan 16",
+      "venue": "Up the Creek Records",
+      "city": "Walnut Creek",
+      "artists": "Side Tangent, Scam Likely, Iinarcs",
+      "details": "a/a $15 6pm til 9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.6.html",
+      "link": "https://www.google.com/search?q=Side+Tangent+Up+the+Creek+Records+Walnut+Creek+Sat+Jan+16+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "55bfa1ff63a8"
     },
     {
       "date": "2027-01-17",
@@ -4586,11 +4584,11 @@
       "day": "Wed Jan 20",
       "venue": "Castro",
       "city": "San Francisco",
-      "artists": "dj Meredith Marka, screening of latest Rhosl Episode",
+      "artists": "dj Meredith Marks, screening of latest Rhosl Episode",
       "details": "a/a $55+ 7pm/8pm #",
       "source": "http://www.foopee.com/punk/the-list/by-date.7.html",
       "link": "https://castrotheatre.com/",
-      "id": "2f9a2e99cd9c"
+      "id": "474f18c62208"
     },
     {
       "date": "2027-01-20",
@@ -5245,6 +5243,17 @@
     {
       "date": "2027-01-30",
       "day": "Sat Jan 30",
+      "venue": "924 Gilman Street",
+      "city": "Berkeley",
+      "artists": "Lucrecia, 24 Gore, Execute The Captor, Decades In, Arcade9",
+      "details": "a/a $12/$15 6pm/6:30pm @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.8.html",
+      "link": "https://www.924gilman.org/",
+      "id": "69a8488a810c"
+    },
+    {
+      "date": "2027-01-30",
+      "day": "Sat Jan 30",
       "venue": "Castro",
       "city": "San Francisco",
       "artists": "Stamptown, host Zach Zucker",
@@ -5340,6 +5349,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.8.html",
       "link": "https://www.google.com/search?q=Joe+Peters+%26+SLow+Train+Up+the+Creek+Records+Walnut+Creek+Sat+Jan+30+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "a5b5269a1dfb"
+    },
+    {
+      "date": "2027-01-31",
+      "day": "Sun Jan 31",
+      "venue": "924 Gilman Street",
+      "city": "Berkeley",
+      "artists": "Mismiths, Children Of Eden, Them Creatures, Normal Weirds",
+      "details": "a/a $12/$15 6:30pm/7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.8.html",
+      "link": "https://www.924gilman.org/",
+      "id": "b3660e6d1ea6"
     },
     {
       "date": "2027-01-31",
@@ -5872,6 +5892,17 @@
     {
       "date": "2027-02-11",
       "day": "Thu Feb 11",
+      "venue": "Ritz",
+      "city": "San Jose",
+      "artists": "Haunt Me, Midi Memory, Stare Away",
+      "details": "a/a $22.14 7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.10.html",
+      "link": "https://theritzsanjose.com/",
+      "id": "858447a954cc"
+    },
+    {
+      "date": "2027-02-11",
+      "day": "Thu Feb 11",
       "venue": "Thee Stork Club",
       "city": "Oakland",
       "artists": "Famous Mammals (album release), April Magazine, Glands Of External Secretions",
@@ -6178,6 +6209,17 @@
       "id": "a7ea29c76bc1"
     },
     {
+      "date": "2027-02-16",
+      "day": "Tue Feb 16",
+      "venue": "Great American Music Hall",
+      "city": "San Francisco",
+      "artists": "Ciaran",
+      "details": "a/a $25/$30 8pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.11.html",
+      "link": "https://gamh.com/",
+      "id": "53ae9224a046"
+    },
+    {
       "date": "2027-02-17",
       "day": "Wed Feb 17",
       "venue": "Fillmore",
@@ -6279,6 +6321,17 @@
     {
       "date": "2027-02-19",
       "day": "Fri Feb 19",
+      "venue": "Chapel",
+      "city": "San Francisco",
+      "artists": "Sun Ra Arkestra",
+      "details": "a/a $70.79+ 7:30pm/8:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.11.html",
+      "link": "https://thechapelsf.com/",
+      "id": "1137ed2d6966"
+    },
+    {
+      "date": "2027-02-19",
+      "day": "Fri Feb 19",
       "venue": "Fox Theater Oakland",
       "city": "Oakland",
       "artists": "Jordan Jensen",
@@ -6352,6 +6405,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.11.html",
       "link": "https://castrotheatre.com/",
       "id": "d3232690c1da"
+    },
+    {
+      "date": "2027-02-20",
+      "day": "Sat Feb 20",
+      "venue": "Chapel",
+      "city": "San Francisco",
+      "artists": "Sun Ra Arkestra",
+      "details": "a/a $70.79+ 7:30pm/8:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.11.html",
+      "link": "https://thechapelsf.com/",
+      "id": "73678b7ed837"
     },
     {
       "date": "2027-02-20",
@@ -7115,6 +7179,17 @@
     {
       "date": "2027-03-06",
       "day": "Sat Mar 6",
+      "venue": "Regency Ballroom",
+      "city": "San Francisco",
+      "artists": "Mary Droppinz",
+      "details": "18+ 7pm/8pm #",
+      "source": "http://www.foopee.com/punk/the-list/by-date.13.html",
+      "link": "https://www.theregencyballroom.com/",
+      "id": "7632d40fd929"
+    },
+    {
+      "date": "2027-03-06",
+      "day": "Sat Mar 6",
       "venue": "Rickshaw Stop",
       "city": "San Francisco",
       "artists": "Sleepytime Gorilla Museum",
@@ -7122,6 +7197,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.13.html",
       "link": "https://rickshawstop.com/",
       "id": "38e6b3377976"
+    },
+    {
+      "date": "2027-03-06",
+      "day": "Sat Mar 6",
+      "venue": "Ritz",
+      "city": "San Jose",
+      "artists": "Extermination Dismmberment, Organectomy, Vomit Forth, NecroticGoreBeast",
+      "details": "a/a $31.39 6:30pm @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.13.html",
+      "link": "https://theritzsanjose.com/",
+      "id": "75d12b646276"
     },
     {
       "date": "2027-03-06",
@@ -7379,6 +7465,17 @@
     {
       "date": "2027-03-12",
       "day": "Fri Mar 12",
+      "venue": "Ritz",
+      "city": "San Jose",
+      "artists": "Ov Sulfur, Sable Hills, Crimson Armanda, Cabal NecroticGoreBeast",
+      "details": "a/a",
+      "source": "http://www.foopee.com/punk/the-list/by-date.14.html",
+      "link": "https://theritzsanjose.com/",
+      "id": "a5ebd1877efe"
+    },
+    {
+      "date": "2027-03-12",
+      "day": "Fri Mar 12",
       "venue": "Uptown Theater",
       "city": "Napa",
       "artists": "40 Fingers",
@@ -7470,7 +7567,7 @@
       "venue": "Ritz",
       "city": "San Jose",
       "artists": "Haywire, Dark Thoughts, Gvllow",
-      "details": "a/a $19/$25 5:30pm/7pm @ (sold out",
+      "details": "a/a $19/$25 5:30pm/7pm @ (sold out)",
       "source": "http://www.foopee.com/punk/the-list/by-date.14.html",
       "link": "https://theritzsanjose.com/",
       "id": "91ce803e7a5a"
@@ -7507,6 +7604,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.14.html",
       "link": "https://catalystclub.com/",
       "id": "471d7f6c8c13"
+    },
+    {
+      "date": "2027-03-14",
+      "day": "Sun Mar 14",
+      "venue": "Great American Music Hall",
+      "city": "San Francisco",
+      "artists": "Zorn, Medeski, Lombardo",
+      "details": "a/a $40/$55 ($20 students - $99 balcony) 3pm/4pm (was dec 6th)",
+      "source": "http://www.foopee.com/punk/the-list/by-date.14.html",
+      "link": "https://gamh.com/",
+      "id": "bdf9a616dc88"
     },
     {
       "date": "2027-03-14",
@@ -8040,6 +8148,17 @@
     {
       "date": "2027-03-26",
       "day": "Fri Mar 26",
+      "venue": "Chapel",
+      "city": "San Francisco",
+      "artists": "Karen Y Los Remedios",
+      "details": "a/a $29.81 8pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.16.html",
+      "link": "https://thechapelsf.com/",
+      "id": "250c0e937658"
+    },
+    {
+      "date": "2027-03-26",
+      "day": "Fri Mar 26",
       "venue": "SF Civic Auditorium",
       "city": "San Francisco",
       "artists": "2 Hollis, Lucy Bedroque, Conceal",
@@ -8107,6 +8226,17 @@
     {
       "date": "2027-03-27",
       "day": "Sat Mar 27",
+      "venue": "Chapel",
+      "city": "San Francisco",
+      "artists": "Victor Jones",
+      "details": "a/a $29.81 8pm/9pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.16.html",
+      "link": "https://thechapelsf.com/",
+      "id": "5d673910fa21"
+    },
+    {
+      "date": "2027-03-27",
+      "day": "Sat Mar 27",
       "venue": "Crepe Place",
       "city": "Santa Cruz",
       "artists": "World News",
@@ -8125,17 +8255,6 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.16.html",
       "link": "https://theindependentsf.com/",
       "id": "58ed82017aef"
-    },
-    {
-      "date": "2027-03-27",
-      "day": "Sat Mar 27",
-      "venue": "Ritz",
-      "city": "San Jose",
-      "artists": "Ov Sulfer",
-      "details": "?/?",
-      "source": "http://www.foopee.com/punk/the-list/by-date.16.html",
-      "link": "https://theritzsanjose.com/",
-      "id": "ff23bd33c374"
     },
     {
       "date": "2027-03-27",
@@ -8194,6 +8313,28 @@
       "id": "e77fe34a8ce2"
     },
     {
+      "date": "2027-03-29",
+      "day": "Mon Mar 29",
+      "venue": "Great American Music Hall",
+      "city": "San Francisco",
+      "artists": "Helen",
+      "details": "a/a $25/$28 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
+      "link": "https://gamh.com/",
+      "id": "602762bc7214"
+    },
+    {
+      "date": "2027-03-29",
+      "day": "Mon Mar 29",
+      "venue": "Lost Church",
+      "city": "Santa Rosa",
+      "artists": "Travis Hayes, Cory Branan",
+      "details": "a/a 7:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
+      "link": "https://www.google.com/search?q=Travis+Hayes+Lost+Church+Santa+Rosa+Mon+Mar+29+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "190c553749c0"
+    },
+    {
       "date": "2027-03-30",
       "day": "Tue Mar 30",
       "venue": "SF Independent",
@@ -8203,6 +8344,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
       "link": "https://theindependentsf.com/",
       "id": "8a71a543d421"
+    },
+    {
+      "date": "2027-03-30",
+      "day": "Tue Mar 30",
+      "venue": "Lost Church",
+      "city": "Santa Rosa",
+      "artists": "Travis Hayes, Cory Branan",
+      "details": "a/a 7:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
+      "link": "https://www.google.com/search?q=Travis+Hayes+Lost+Church+Santa+Rosa+Tue+Mar+30+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "b54e6efb38e8"
     },
     {
       "date": "2027-03-30",
@@ -8262,6 +8414,17 @@
     {
       "date": "2027-04-02",
       "day": "Fri Apr 2",
+      "venue": "Great American Music Hall",
+      "city": "San Francisco",
+      "artists": "Eartheater",
+      "details": "a/a $35-$40 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
+      "link": "https://gamh.com/",
+      "id": "d82a153cc37f"
+    },
+    {
+      "date": "2027-04-02",
+      "day": "Fri Apr 2",
       "venue": "SF Independent",
       "city": "San Francisco",
       "artists": "Rikas",
@@ -8269,6 +8432,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
       "link": "https://theindependentsf.com/",
       "id": "0524fa0a87f9"
+    },
+    {
+      "date": "2027-04-02",
+      "day": "Fri Apr 2",
+      "venue": "Uptown Theater",
+      "city": "Napa",
+      "artists": "Black Violin",
+      "details": "12+ (under 16 with adult) $42.75+ 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
+      "link": "https://uptowntheatrenapa.com/",
+      "id": "0103c3d026aa"
     },
     {
       "date": "2027-04-03",
@@ -8350,6 +8524,17 @@
     {
       "date": "2027-04-04",
       "day": "Sun Apr 4",
+      "venue": "Ritz",
+      "city": "San Jose",
+      "artists": "Melrose Avenue, Nate Vickers, Bailey Spinn, Vampp",
+      "details": "a/a $33.975 6pm @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.17.html",
+      "link": "https://theritzsanjose.com/",
+      "id": "97c1813082c9"
+    },
+    {
+      "date": "2027-04-04",
+      "day": "Sun Apr 4",
       "venue": "Chase Center",
       "city": "San Francisco",
       "artists": "Hans Zimmer",
@@ -8419,7 +8604,7 @@
       "venue": "San Jose Civic Center",
       "city": "San Jose",
       "artists": "Forever K-Pop (tribute)",
-      "details": "a/a #",
+      "details": "a/a $78.50-$43.75 6:30pm#",
       "source": "http://www.foopee.com/punk/the-list/by-date.18.html",
       "link": "https://sanjosetheaters.org/theaters/san-jose-civic/",
       "id": "c28bce1c8963"
@@ -8482,6 +8667,17 @@
     {
       "date": "2027-04-08",
       "day": "Thu Apr 8",
+      "venue": "Regency Ballroom",
+      "city": "San Francisco",
+      "artists": "Starting Line, Cartel, Weatherbox",
+      "details": "a/a 6pm/7pm # @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.18.html",
+      "link": "https://www.theregencyballroom.com/",
+      "id": "e802f5578446"
+    },
+    {
+      "date": "2027-04-08",
+      "day": "Thu Apr 8",
       "venue": "Warfield",
       "city": "San Francisco",
       "artists": "Lucky Daye",
@@ -8518,7 +8714,7 @@
       "venue": "Fillmore",
       "city": "San Francisco",
       "artists": "Lambrini Girls, Sprints",
-      "details": "a/a 7pm/8pm #",
+      "details": "a/a 7pm/8pm # (sold out)",
       "source": "http://www.foopee.com/punk/the-list/by-date.18.html",
       "link": "https://thefillmore.com/",
       "id": "46b6e3e666d7"
@@ -8610,6 +8806,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.18.html",
       "link": "https://www.google.com/search?q=Glen+Phillips+Hopmonk+Novato+Sun+Apr+11+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "3694b2548152"
+    },
+    {
+      "date": "2027-04-11",
+      "day": "Sun Apr 11",
+      "venue": "Warfield",
+      "city": "San Francisco",
+      "artists": "Damned, Flamin' Groovies",
+      "details": "a/a 8pm #",
+      "source": "http://www.foopee.com/punk/the-list/by-date.18.html",
+      "link": "https://www.thewarfieldtheatre.com/",
+      "id": "3553cbb168a1"
     },
     {
       "date": "2027-04-12",
@@ -8823,12 +9030,12 @@
     {
       "date": "2027-04-23",
       "day": "Fri Apr 23",
-      "venue": "Fillmore",
+      "venue": "Regency Ballroom",
       "city": "San Francisco",
       "artists": "Getdown Services, Antony Szmierek",
-      "details": "a/a 7pm/8pm #",
+      "details": "a/a $42.34 ($65.62 seated) 7pm/8pm #",
       "source": "http://www.foopee.com/punk/the-list/by-date.20.html",
-      "link": "https://thefillmore.com/",
+      "link": "https://www.theregencyballroom.com/",
       "id": "b93f6c58cad6"
     },
     {
@@ -9006,6 +9213,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.21.html",
       "link": "https://thegreekberkeley.com/",
       "id": "86c71da64cb2"
+    },
+    {
+      "date": "2027-04-30",
+      "day": "Fri Apr 30",
+      "venue": "Regency Ballroom",
+      "city": "San Francisco",
+      "artists": "Shadow Of Intent, Archspire, Disembodied Tyrant, Enterprise Earth",
+      "details": "a/a 6pm/7pm # @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.21.html",
+      "link": "https://www.theregencyballroom.com/",
+      "id": "3f8ff3342400"
     },
     {
       "date": "2027-05-01",
@@ -9427,6 +9645,17 @@
       "id": "eba122b26563"
     },
     {
+      "date": "2027-05-14",
+      "day": "Fri May 14",
+      "venue": "Warfield",
+      "city": "San Francisco",
+      "artists": "Elbow (perfoming Asleep in the Back)",
+      "details": "6+ 7pm/8pm #",
+      "source": "http://www.foopee.com/punk/the-list/by-date.23.html",
+      "link": "https://www.thewarfieldtheatre.com/",
+      "id": "a789ffd9049b"
+    },
+    {
       "date": "2027-05-15",
       "day": "Sat May 15",
       "venue": "Bimbo's 365 Club",
@@ -9469,6 +9698,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.23.html",
       "link": "https://www.theregencyballroom.com/",
       "id": "60eaed25be15"
+    },
+    {
+      "date": "2027-05-16",
+      "day": "Sun May 16",
+      "venue": "Chapel",
+      "city": "San Francisco",
+      "artists": "Felice Brothers",
+      "details": "a/a $30/$35 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.23.html",
+      "link": "https://thechapelsf.com/",
+      "id": "6feb19e25342"
     },
     {
       "date": "2027-05-16",
@@ -9658,6 +9898,17 @@
       "id": "cf2d7434abb4"
     },
     {
+      "date": "2027-05-21",
+      "day": "Fri May 21",
+      "venue": "Uptown Theater",
+      "city": "Napa",
+      "artists": "Amy Grant",
+      "details": "12+ (under 16 with adult) $55.25+ 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.24.html",
+      "link": "https://uptowntheatrenapa.com/",
+      "id": "e914078337c8"
+    },
+    {
       "date": "2027-05-22",
       "day": "Sat May 22",
       "venue": "49's Stadium",
@@ -9667,6 +9918,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.24.html",
       "link": "https://www.google.com/search?q=Stray+Kids+49%27s+Stadium+Santa+Clara+Sat+May+22+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "ba09b2d85555"
+    },
+    {
+      "date": "2027-05-23",
+      "day": "Sun May 23",
+      "venue": "Warfield",
+      "city": "San Francisco",
+      "artists": "Haute & Freddy",
+      "details": "a/a 7pm/8pm #",
+      "source": "http://www.foopee.com/punk/the-list/by-date.24.html",
+      "link": "https://www.thewarfieldtheatre.com/",
+      "id": "d31e29d65318"
     },
     {
       "date": "2027-05-24",
