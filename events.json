@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-05 02:17 PM PT",
-    "event_count": 875,
+    "updated_at": "2026-12-06 02:21 PM PT",
+    "event_count": 877,
     "week_count": 27,
     "weeks": [
       {
@@ -164,7 +164,7 @@
         "start": "2027-05-31",
         "end": "2027-06-06",
         "label": "May 31–Jun 6, 2027",
-        "count": 1
+        "count": 3
       }
     ],
     "source_pages": [
@@ -326,9 +326,9 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.26.html",
-        "events": 1,
+        "events": 3,
         "first_date": "2027-06-01",
-        "last_date": "2027-06-01"
+        "last_date": "2027-06-04"
       }
     ]
   },
@@ -9984,6 +9984,28 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
       "link": "https://www.augusthallsf.com/",
       "id": "1fc3190eb537"
+    },
+    {
+      "date": "2027-06-04",
+      "day": "Fri Jun 4",
+      "venue": "Cow Palace",
+      "city": "Daly City",
+      "artists": "A Perfect Circle, Cult",
+      "details": "a/a 8pm #",
+      "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
+      "link": "https://cowpalace.com/",
+      "id": "82ae6438624a"
+    },
+    {
+      "date": "2027-06-04",
+      "day": "Fri Jun 4",
+      "venue": "Ritz",
+      "city": "San Jose",
+      "artists": "Snot, Lions At The Gate, Magdalene Rose a/a $36.80 6:30pm",
+      "details": "a/a $33.975 6pm @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
+      "link": "https://theritzsanjose.com/",
+      "id": "a05463546a6a"
     }
   ]
 }
