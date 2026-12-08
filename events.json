@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated_at": "2026-12-06 02:21 PM PT",
-    "event_count": 877,
+    "updated_at": "2026-12-07 08:20 PM PT",
+    "event_count": 840,
     "week_count": 27,
     "weeks": [
       {
         "start": "2026-11-30",
         "end": "2026-12-06",
         "label": "Nov 30–Dec 6, 2026",
-        "count": 59
+        "count": 20
       },
       {
         "start": "2026-12-07",
@@ -50,7 +50,7 @@
         "start": "2027-01-18",
         "end": "2027-01-24",
         "label": "Jan 18–24, 2027",
-        "count": 36
+        "count": 37
       },
       {
         "start": "2027-01-25",
@@ -164,14 +164,14 @@
         "start": "2027-05-31",
         "end": "2027-06-06",
         "label": "May 31–Jun 6, 2027",
-        "count": 3
+        "count": 4
       }
     ],
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 59,
-        "first_date": "2026-12-05",
+        "events": 20,
+        "first_date": "2026-12-06",
         "last_date": "2026-12-06"
       },
       {
@@ -212,7 +212,7 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.7.html",
-        "events": 36,
+        "events": 37,
         "first_date": "2027-01-18",
         "last_date": "2027-01-24"
       },
@@ -326,448 +326,13 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.26.html",
-        "events": 3,
+        "events": 4,
         "first_date": "2027-06-01",
-        "last_date": "2027-06-04"
+        "last_date": "2027-06-05"
       }
     ]
   },
   "events": [
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "4 Star Theater",
-      "city": "San Francisco",
-      "artists": "Dagmar Zuniga",
-      "details": "a/a 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Dagmar+Zuniga+4+Star+Theater+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "bbfaa13ed572"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "924 Gilman Street",
-      "city": "Berkeley",
-      "artists": "First Day Back, Punxsutawney",
-      "details": "a/a $20/$25 6:30pm/7:30pm (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.924gilman.org/",
-      "id": "a50e545ba797"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "924 Gilman Street",
-      "city": "Berkeley",
-      "artists": "Punk Yoga",
-      "details": "a/a $5/$10 noon",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.924gilman.org/",
-      "id": "ab342ff2c16c"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Oakland Arena",
-      "city": "Oakland",
-      "artists": "John Summit, Cassian, Mesto",
-      "details": "a/a (18+ recommended) $57.05+ 7pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://oaklandarena.com/",
-      "id": "bc8046ef5385"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Back Water Arts",
-      "city": "San Jose",
-      "artists": "Beatus Ille, Later Alligator, Memo And The Notebooks, Celedon",
-      "details": "a/a $12-$15 sliding 7pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "681 Quinn Ave.",
-      "link": "https://www.google.com/search?q=Beatus+Ille+Back+Water+Arts+San+Jose+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "c0f3261a8482"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Bottom of the Hill",
-      "city": "San Francisco",
-      "artists": "Sonny & His Rhinestone Sunsets, Kelly McFarling, Noelle & The Deserters",
-      "details": "21+ $25.31 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.bottomofthehill.com/",
-      "id": "f26714a161bd"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Caravan Lounge",
-      "city": "San Jose",
-      "artists": "Ethnocide, Metalmorfosis",
-      "details": "21+ free 10pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Ethnocide+Caravan+Lounge+San+Jose+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "b91adbdcce4c"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Castro",
-      "city": "San Francisco",
-      "artists": "Marc Maron (live taping)",
-      "details": "a/a 6pm/7pm and 9pm/9:30pm shows # (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://castrotheatre.com/",
-      "id": "a2233e75f2e5"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Catalyst",
-      "city": "Santa Cruz",
-      "artists": "Expendables",
-      "details": "16+ $43.60 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://catalystclub.com/",
-      "id": "7d4a7573d482"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "SF Civic Auditorium",
-      "city": "San Francisco",
-      "artists": "It's Murph, Tobiahs",
-      "details": "18+ $78.15 8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://billgrahamcivic.com/",
-      "id": "52e078a9ac49"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "DNA Lounge",
-      "city": "San Francisco",
-      "artists": "Exhumed, Jarhead Fertilizer, Savage Master, Molder",
-      "details": "a/a $25/$36 8:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.dnalounge.com/",
-      "id": "b1820d4653b8"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "FML Studios",
-      "city": "Oakland",
-      "artists": "Amanita Supernova, Dusty Slims, Strawberry Panic, Mox",
-      "details": "a/a $10 6:30pm/7pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "2400 Filbert Street",
-      "link": "https://www.google.com/search?q=Amanita+Supernova+FML+Studios+Oakland+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "52691af8d6bc"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Faction Brewing",
-      "city": "Alameda",
-      "artists": "Knights Of Molino (4:30pm), Psycotic Pineapple, Deke Dickerson (solo electric), Pollo Del Mar, Surf Monster, dj Sid Presley, vendors",
-      "details": "a/a $5 (12 and under free) 10am til 6pm (Rock n Roll Flea Market)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://factionbrewing.com/",
-      "id": "ae066aee316f"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Fillmore",
-      "city": "San Francisco",
-      "artists": "Rex Foundaton Benefit",
-      "details": "a/a $125 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://thefillmore.com/",
-      "id": "d68e69e80ca7"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Fireside Lounge",
-      "city": "Alameda",
-      "artists": "Okamoniks, Greyhound Playboys, Solo Organ, C.J. Briggs, Headboggle, djs",
-      "details": "21+ 5pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Okamoniks+Fireside+Lounge+Alameda+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "22bc85f28214"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "First Church of the Buzzard",
-      "city": "Oakland",
-      "artists": "Habak, Catharsis, Mutilated Tongue, Mordeo, Choke, Canaille",
-      "details": "a/a $20 6pm/7pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Habak+First+Church+of+the+Buzzard+Oakland+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "29087553cb3c"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Fox Theater Oakland",
-      "city": "Oakland",
-      "artists": "String Cheese Incident",
-      "details": "a/a $88.45 ($154.25 2 day ticket) 7pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://thefoxoakland.com/",
-      "id": "71bcb3f54540"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Hopmonk",
-      "city": "Sebastopol",
-      "artists": "Roy Rogers & The Delta Rhythm Kings",
-      "details": "21+ 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Roy+Rogers+%26+The+Delta+Rhythm+Kings+Hopmonk+Sebastopol+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "42f9cc497761"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Hotel Utah",
-      "city": "San Francisco",
-      "artists": "Rolling Blackout, Lost Ethos, Watching Us",
-      "details": "21+ $12/$15 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://hotelutah.com/",
-      "id": "7024a99290ed"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "I Hate Records",
-      "city": "San Francisco",
-      "artists": "False Flag, Special Forces 805, Drugs, Fatale",
-      "details": "a/a $5-$10 7pm-10pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "413 Haight Street",
-      "link": "https://www.google.com/search?q=False+Flag+I+Hate+Records+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "b74cf0d4fe1d"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "SF Independent",
-      "city": "San Francisco",
-      "artists": "Dragon Smoke, Heeters, dj Harry Duncan",
-      "details": "21+ $57.05 8:30pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theindependentsf.com/",
-      "id": "28982afd08de"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Ivy Room",
-      "city": "Albany",
-      "artists": "Harold Ray & East Side Dynamite, Seagulls, dj Booth",
-      "details": "21+ 7pm/8pm (Flamin' Groovies cancelled)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://ivyroom.com/",
-      "id": "d05cef850bb9"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Jury Room",
-      "city": "Santa Cruz",
-      "artists": "Dead Kampers, Surf Creeps, Kevin Moan",
-      "details": "21+ $10 9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Dead+Kampers+Jury+Room+Santa+Cruz+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "27bc07f6d9eb"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Kilowatt",
-      "city": "San Francisco",
-      "artists": "Afflicted, Jackson Saints, Fast Friends",
-      "details": "21+ $13.39 1pm (Dan Rancid's Birthday Party)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://kilowattbar.com/",
-      "id": "478526e023d5"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Knockout",
-      "city": "San Francisco",
-      "artists": "Transient, Quincallero, Scott Arford, dj Pinch-I-Lesli",
-      "details": "21+ $10 5pm/6pm til 9pm (early show)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theknockoutsf.com/",
-      "id": "f493f76b5d6f"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "The Masonic",
-      "city": "San Francisco",
-      "artists": "Trivium, In Flames, Orbit Culture, Frozen Soul",
-      "details": "a/a $59.75 ($75.75 seated) 5:30pm/6:35pm # @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://masonicsf.com/",
-      "id": "5f9acdd15404"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Merchants Saloon",
-      "city": "Oakland",
-      "artists": "Freak Accident, Phantsmal Abyss, Sterile Eyes, Crystal Logic",
-      "details": "21+ $15 8pm (Canker Benefit)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "401 2nd St.",
-      "link": "https://www.google.com/search?q=Freak+Accident+Merchants+Saloon+Oakland+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "c58a527f3c23"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "O'Reilly's",
-      "city": "San Francisco",
-      "artists": "Superbloom, Gozzard, Hot Tub Action, Cancer And Capricorn",
-      "details": "21+ $10/$15 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "1840 Haight Street",
-      "link": "https://www.google.com/search?q=Superbloom+O%27Reilly%27s+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "20e47f0b3862"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Oakland Event Center",
-      "city": "Oakland",
-      "artists": "Plush Motel",
-      "details": "21+ $25 9pm til 2am",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "1500 Broadway",
-      "link": "https://www.google.com/search?q=Plush+Motel+Oakland+Event+Center+Oakland+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "083e4ef4c067"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "On Broadway at Mabuhay Gardens",
-      "city": "San Francisco",
-      "artists": "Exhumed, Jarhead fertilizer, Savage Master, Molder",
-      "details": "a/a $25/$390 6:30pm/7:30pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Exhumed+On+Broadway+at+Mabuhay+Gardens+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "b1820d4653b8"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Phoenix Theater",
-      "city": "Petaluma",
-      "artists": "Toast Machine, Coffin Hunters, Punked Out Pretty",
-      "details": "a/a $15.49 7:30pm/8pm (122nd Birthday)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.thephoenixtheater.com/",
-      "id": "b752a16090a4"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Rickshaw Stop",
-      "city": "San Francisco",
-      "artists": "Alison's Halo, Cathedral Bells",
-      "details": "a/a $22/$25 8pm/9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://rickshawstop.com/",
-      "id": "860a0db12964"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Taraval Castle",
-      "city": "San Francisco",
-      "artists": "Altar, Reward, Learus, Cork Tree",
-      "details": "a/a $10 6pm (message bands for location)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Altar+Taraval+Castle+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "b22083421724"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Thee Stork Club",
-      "city": "Oakland",
-      "artists": "Sarah Coolidge, Freight Train Lady, Suver",
-      "details": "21+ $12/$15 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theestorkclub.com/",
-      "id": "61daf4a2270a"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Thrillhouse Recorrds",
-      "city": "San Francisco",
-      "artists": "Fun Control (record release), Throat Rip, Huck, Lawnmower, Fixxer",
-      "details": "a/a free 4pm @",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Fun+Control+Thrillhouse+Recorrds+San+Francisco+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "d91200a87006"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "UC Theater",
-      "city": "Berkeley",
-      "artists": "Kamasi Washington, Bartees Strange, Hannah Lew",
-      "details": "a/a $65 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://uctheatre.net/",
-      "id": "c1bdc64d3a02"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Up the Creek Records",
-      "city": "Walnut Creek",
-      "artists": "Right Proper, Peaboo And The Cats, Coral 9",
-      "details": "a/a $15 6pm til 9pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Right+Proper+Up+the+Creek+Records+Walnut+Creek+Sat+Dec+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "848a84d96f54"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Uptown Theater",
-      "city": "Napa",
-      "artists": "Gary Allan",
-      "details": "12+ (under 16 with adult) 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://uptowntheatrenapa.com/",
-      "id": "d008e3beb679"
-    },
-    {
-      "date": "2026-12-05",
-      "day": "Sat Dec 5",
-      "venue": "Warfield",
-      "city": "San Francisco",
-      "artists": "Berner, Paul Wall, Baby Bash",
-      "details": "6+ 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.thewarfieldtheatre.com/",
-      "id": "d40140160d8c"
-    },
     {
       "date": "2026-12-06",
       "day": "Sun Dec 6",
@@ -1920,12 +1485,12 @@
     {
       "date": "2026-12-12",
       "day": "Sat Dec 12",
-      "venue": "O'Reilly's",
+      "venue": "O'Reillys Pub",
       "city": "San Francisco",
       "artists": "Spongebath, Above The Embers, Black Gold Sun, Agony Aunts",
       "details": "21+ 7pm",
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
-      "link": "https://www.google.com/search?q=Spongebath+O%27Reilly%27s+San+Francisco+Sat+Dec+12+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "link": "https://www.google.com/search?q=Spongebath+O%27Reillys+Pub+San+Francisco+Sat+Dec+12+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "791706289047"
     },
     {
@@ -4898,6 +4463,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.7.html",
       "link": "https://theritzsanjose.com/",
       "id": "503fc7dfecfc"
+    },
+    {
+      "date": "2027-01-23",
+      "day": "Sat Jan 23",
+      "venue": "Streetlight Records",
+      "city": "San Jose",
+      "artists": "Cremello",
+      "details": "a/a free 3pm til 4pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.7.html",
+      "link": "https://www.google.com/search?q=Cremello+Streetlight+Records+San+Jose+Sat+Jan+23+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "d0464b6c04c7"
     },
     {
       "date": "2027-01-24",
@@ -10006,6 +9582,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
       "link": "https://theritzsanjose.com/",
       "id": "a05463546a6a"
+    },
+    {
+      "date": "2027-06-05",
+      "day": "Sat Jun 5",
+      "venue": "SF Independent",
+      "city": "San Francisco",
+      "artists": "CG5",
+      "details": "a/a $55.64 2pm/2:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
+      "link": "https://theindependentsf.com/",
+      "id": "7383d292ef93"
     }
   ]
 }
