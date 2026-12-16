@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated_at": "2026-12-15 11:22 PM PT",
-    "event_count": 851,
+    "updated_at": "2026-12-16 02:37 PM PT",
+    "event_count": 855,
     "week_count": 26,
     "weeks": [
       {
         "start": "2026-12-14",
         "end": "2026-12-20",
         "label": "Dec 14–20, 2026",
-        "count": 97
+        "count": 93
       },
       {
         "start": "2026-12-21",
@@ -26,13 +26,13 @@
         "start": "2027-01-04",
         "end": "2027-01-10",
         "label": "Jan 4–10, 2027",
-        "count": 25
+        "count": 27
       },
       {
         "start": "2027-01-11",
         "end": "2027-01-17",
         "label": "Jan 11–17, 2027",
-        "count": 54
+        "count": 55
       },
       {
         "start": "2027-01-18",
@@ -50,13 +50,13 @@
         "start": "2027-02-01",
         "end": "2027-02-07",
         "label": "Feb 1–7, 2027",
-        "count": 35
+        "count": 36
       },
       {
         "start": "2027-02-08",
         "end": "2027-02-14",
         "label": "Feb 8–14, 2027",
-        "count": 44
+        "count": 46
       },
       {
         "start": "2027-02-15",
@@ -68,7 +68,7 @@
         "start": "2027-02-22",
         "end": "2027-02-28",
         "label": "Feb 22–28, 2027",
-        "count": 63
+        "count": 65
       },
       {
         "start": "2027-03-01",
@@ -164,8 +164,8 @@
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 97,
-        "first_date": "2026-12-15",
+        "events": 93,
+        "first_date": "2026-12-16",
         "last_date": "2026-12-20"
       },
       {
@@ -182,13 +182,13 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.3.html",
-        "events": 25,
+        "events": 27,
         "first_date": "2027-01-06",
         "last_date": "2027-01-10"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.4.html",
-        "events": 54,
+        "events": 55,
         "first_date": "2027-01-11",
         "last_date": "2027-01-17"
       },
@@ -206,13 +206,13 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.7.html",
-        "events": 35,
+        "events": 36,
         "first_date": "2027-02-01",
         "last_date": "2027-02-07"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.8.html",
-        "events": 44,
+        "events": 46,
         "first_date": "2027-02-08",
         "last_date": "2027-02-14"
       },
@@ -224,7 +224,7 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.10.html",
-        "events": 63,
+        "events": 65,
         "first_date": "2027-02-22",
         "last_date": "2027-02-28"
       },
@@ -321,127 +321,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Bottom of the Hill",
-      "city": "San Francisco",
-      "artists": "Velvet Teen, Shutups, Pocket Full Of Crumbs",
-      "details": "a/a $15/$20 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.bottomofthehill.com/",
-      "id": "3a4a7917c5af"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Cafe Du Nord",
-      "city": "San Francisco",
-      "artists": "Josie Edwards, Hudson Ingram",
-      "details": "a/a $28.30 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://cafedunord.com/",
-      "id": "bb450197d8a2"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Castro",
-      "city": "San Francisco",
-      "artists": "Syd, Jaymin",
-      "details": "a/a $64+ 7pm/8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://castrotheatre.com/",
-      "id": "8f849e1d18ca"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Hopmonk",
-      "city": "Sebastopol",
-      "artists": "Pokey LaFarge, Cicada Rhythm",
-      "details": "21+ $53.37 7pm/8pm (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Pokey+LaFarge+Hopmonk+Sebastopol+Tue+Dec+15+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "dc58e807171b"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "SF Independent",
-      "city": "San Francisco",
-      "artists": "Labiahead (tribute), Charlene Kaye, Lena Hall & Meg Toohey",
-      "details": "21+ $36.59 7:30pm/8pm (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theindependentsf.com/",
-      "id": "26e9855323e1"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Knockout",
-      "city": "San Francisco",
-      "artists": "Minnie Pastrami (album release), Hollow Minds (acoustic), Sapphic Boi, Common Relics",
-      "details": "21+ $10 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theknockoutsf.com/",
-      "id": "90f7bb59c950"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Make Out Room",
-      "city": "San Francisco",
-      "artists": "Karl Evangelista And Grex, Rent Romus's Spirit Ensemble",
-      "details": "21+ 7pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Karl+Evangelista+And+Grex+Make+Out+Room+San+Francisco+Tue+Dec+15+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "8f87014febb3"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Rickshaw Stop",
-      "city": "San Francisco",
-      "artists": "Ruby Haunt, VHS Ghost, ZZ",
-      "details": "a/a $20/$25 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://rickshawstop.com/",
-      "id": "96d249112c72"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Thee Stork Club",
-      "city": "Oakland",
-      "artists": "Obby Lobby, Osidienne Obsurd",
-      "details": "21+ $12/$15 8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theestorkclub.com/",
-      "id": "6ab62df7b2bf"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Uptown Theater",
-      "city": "Napa",
-      "artists": "Father John Misty, Damien Jurado",
-      "details": "a/a 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://uptowntheatrenapa.com/",
-      "id": "95cf066a7ff7"
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Tue Dec 15",
-      "venue": "Warfield",
-      "city": "San Francisco",
-      "artists": "Xlov",
-      "details": "a/a 6:30pm/7:30pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.thewarfieldtheatre.com/",
-      "id": "68cd26728b97"
-    },
     {
       "date": "2026-12-16",
       "day": "Wed Dec 16",
@@ -710,6 +589,17 @@
     {
       "date": "2026-12-17",
       "day": "Thu Dec 17",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Lyrical Opposition, djs",
+      "details": "a/a 6pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://www.google.com/search?q=Lyrical+Opposition+Sunset+Village+San+Francisco+Thu+Dec+17+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "5f63b65deacd"
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu Dec 17",
       "venue": "Thee Stork Club",
       "city": "Oakland",
       "artists": "Lotus Girl, Scissoring, 555, Moth Morgue, Bit Rot",
@@ -801,7 +691,7 @@
       "venue": "Fox Theater Oakland",
       "city": "Oakland",
       "artists": "Faith No More",
-      "details": "a/a $159.25-$115.5 8pm # $",
+      "details": "a/a $159.25-$115.5 8pm # (sold out)",
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://thefoxoakland.com/",
       "id": "9b992a10cc12"
@@ -908,9 +798,32 @@
     {
       "date": "2026-12-18",
       "day": "Fri Dec 18",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Deadset 805 (tribute)",
+      "details": "a/a $12/$15 6:30pm/7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://www.google.com/search?q=Deadset+805+Sunset+Village+San+Francisco+Fri+Dec+18+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "0d0ab3f927bc"
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri Dec 18",
+      "venue": "Tequila Mockingbird",
+      "city": "San Francisco",
+      "artists": "Jibbers (12.15pm), Step Up, M80's, PTYL vs Demoncast, XoX, Charm World, Junger Cats 2, Stephanie Lindsay, dj Roxy Roller",
+      "details": "21+ free 5pm/6pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "address": "86 2nd Street",
+      "link": "https://www.google.com/search?q=Jibbers+Tequila+Mockingbird+San+Francisco+Fri+Dec+18+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "5bbf63e8b0be"
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri Dec 18",
       "venue": "Thee Stork Club",
       "city": "Oakland",
-      "artists": "Lucifixion, Funeral Chant, Samiarus",
+      "artists": "Lucifixion, Samiarus, Mutate",
       "details": "21+ $18/$20 8pm",
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://theestorkclub.com/",
@@ -959,6 +872,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://www.924gilman.org/",
       "id": "9cf9d220b4af"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat Dec 19",
+      "venue": "Oakland Arena",
+      "city": "Oakland",
+      "artists": "YG, Mozzy, Kalan.frfr, Natalie Nunn, Chef Boy",
+      "details": "a/a $49.50+ 8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://oaklandarena.com/",
+      "id": "c36618885a49"
     },
     {
       "date": "2026-12-19",
@@ -1086,6 +1010,17 @@
     {
       "date": "2026-12-19",
       "day": "Sat Dec 19",
+      "venue": "Great Northern",
+      "city": "San Francisco",
+      "artists": "Tom Of England, Markie, Jeno, Tanquil Elephantizer",
+      "details": "21+ 9pm til 4am",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://thegreatnorthernsf.com/",
+      "id": "f9a62f41c07f"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat Dec 19",
       "venue": "Hopmonk",
       "city": "Novato",
       "artists": "Crying Uncle Bluegrass Band",
@@ -1177,12 +1112,34 @@
       "day": "Sat Dec 19",
       "venue": "Sunset Village",
       "city": "San Francisco",
+      "artists": "Cosmic Kitten, Syssyfit, Fatale, Bitchfit, Loa's Cage, Bombshell, Chisme",
+      "details": "a/a $15/$20 6pm/7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://www.google.com/search?q=Cosmic+Kitten+Sunset+Village+San+Francisco+Sat+Dec+19+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "123bdffb0599"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat Dec 19",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
       "artists": "Cosmic Kitten, Sissy Fit, Fatale, Bitchfit, Bombshell, Lola's Cage, Chisme",
       "details": "a/a $15/$20 6pm/7pm @ (Bitch Fest night 2)",
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "address": "4114 Judah Street",
       "link": "https://www.google.com/search?q=Cosmic+Kitten+Sunset+Village+San+Francisco+Sat+Dec+19+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "123bdffb0599"
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sat Dec 19",
+      "venue": "Thee Stork Club",
+      "city": "San Francisco",
+      "artists": "Emily Afton, Hot Brothers, Suzanimal",
+      "details": "21+ $12/$15 8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://theestorkclub.com/",
+      "id": "de4b93a57e40"
     },
     {
       "date": "2026-12-19",
@@ -2377,6 +2334,17 @@
       "id": "0b699d9c904e"
     },
     {
+      "date": "2027-01-09",
+      "day": "Sat Jan 9",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Alamo Mission Band (tribute)",
+      "details": "a/a 7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.3.html",
+      "link": "https://www.google.com/search?q=Alamo+Mission+Band+Sunset+Village+San+Francisco+Sat+Jan+9+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "3cffeee494d8"
+    },
+    {
       "date": "2027-01-10",
       "day": "Sun Jan 10",
       "venue": "Chapel",
@@ -2408,6 +2376,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.3.html",
       "link": "https://ivyroom.com/",
       "id": "5e10af09f469"
+    },
+    {
+      "date": "2027-01-10",
+      "day": "Sun Jan 10",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Destroy All Humans, Don't Fear The End, Call Me The Boxer, Minerva Hoyt, Anvilchandelier, Let Them Eat Horses",
+      "details": "a/a $15/$20 5pm/6pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.3.html",
+      "link": "https://www.google.com/search?q=Destroy+All+Humans+Sunset+Village+San+Francisco+Sun+Jan+10+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "59657a5f5a98"
     },
     {
       "date": "2027-01-11",
@@ -2873,6 +2852,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
       "link": "https://theritzsanjose.com/",
       "id": "b142318de7d3"
+    },
+    {
+      "date": "2027-01-16",
+      "day": "Sat Jan 16",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Eliminators (record release), Slugger, Diference, Ante, Mr. Radical And Our Fight",
+      "details": "a/a $15/$20 5pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.4.html",
+      "link": "https://www.google.com/search?q=Eliminators+Sunset+Village+San+Francisco+Sat+Jan+16+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "49cc8b8178e6"
     },
     {
       "date": "2027-01-16",
@@ -4098,6 +4088,17 @@
       "id": "f3156f9c781e"
     },
     {
+      "date": "2027-02-04",
+      "day": "Thu Feb 4",
+      "venue": "Napa Music Hall",
+      "city": "Napa",
+      "artists": "Jon Cleary & The Absolute Monster Gentlemen",
+      "details": "6+ (under 16 with adult) $35.60 7pm/8pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.7.html",
+      "link": "https://www.google.com/search?q=Jon+Cleary+%26+The+Absolute+Monster+Gentlemen+Napa+Music+Hall+Napa+Thu+Feb+4+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "e50e4ed52910"
+    },
+    {
       "date": "2027-02-05",
       "day": "Fri Feb 5",
       "venue": "924 Gilman Street",
@@ -4539,6 +4540,17 @@
       "id": "3c593cdd39bc"
     },
     {
+      "date": "2027-02-10",
+      "day": "Wed Feb 10",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Casket Cassette, Dustbowl Champion, Lovers Peak",
+      "details": "a/a $18/$22 6:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.8.html",
+      "link": "https://www.google.com/search?q=Casket+Cassette+Sunset+Village+San+Francisco+Wed+Feb+10+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "6aeeb4a15dc8"
+    },
+    {
       "date": "2027-02-11",
       "day": "Thu Feb 11",
       "venue": "August Hall",
@@ -4827,6 +4839,17 @@
     {
       "date": "2027-02-13",
       "day": "Sat Feb 13",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Miss Fortune, Shivberry, V.a.3, URL",
+      "details": "a/a $15/$20 6:30pm/7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.8.html",
+      "link": "https://www.google.com/search?q=Miss+Fortune+Sunset+Village+San+Francisco+Sat+Feb+13+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "517b63bcb75c"
+    },
+    {
+      "date": "2027-02-13",
+      "day": "Sat Feb 13",
       "venue": "UC Theater",
       "city": "Berkeley",
       "artists": "Rocky Horror Picture Show (Barely Legal shadow cast)",
@@ -5083,7 +5106,7 @@
       "venue": "Fillmore",
       "city": "San Francisco",
       "artists": "Los Lobos",
-      "details": "a/a 7pm/8pm #",
+      "details": "a/a $78 7pm/8pm #",
       "source": "http://www.foopee.com/punk/the-list/by-date.9.html",
       "link": "https://thefillmore.com/",
       "id": "53b3bf8d43ec"
@@ -5454,6 +5477,17 @@
     {
       "date": "2027-02-23",
       "day": "Tue Feb 23",
+      "venue": "Cornerstone",
+      "city": "Berkeley",
+      "artists": "Life Of Agony, Murphy's Law",
+      "details": "a/a $42,72 6:30pm/7:15pm @",
+      "source": "http://www.foopee.com/punk/the-list/by-date.10.html",
+      "link": "https://cornerstoneberkeley.com/",
+      "id": "4ebd791ea216"
+    },
+    {
+      "date": "2027-02-23",
+      "day": "Tue Feb 23",
       "venue": "Fillmore",
       "city": "San Francisco",
       "artists": "Trampled By Turtles",
@@ -5538,6 +5572,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.10.html",
       "link": "https://theritzsanjose.com/",
       "id": "6e0c7a8117eb"
+    },
+    {
+      "date": "2027-02-24",
+      "day": "Wed Feb 24",
+      "venue": "Sunset Village",
+      "city": "San Francisco",
+      "artists": "Blue & Khrysis, R.A.P. Ferrira",
+      "details": "a/a $20/$25 6:30pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.10.html",
+      "link": "https://www.google.com/search?q=Blue+%26+Khrysis+Sunset+Village+San+Francisco+Wed+Feb+24+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "0da7a5fe0a58"
     },
     {
       "date": "2027-02-24",
