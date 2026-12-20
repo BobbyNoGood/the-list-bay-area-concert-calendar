@@ -1,5 +1,5 @@
-VENUE CLEANUP REPORT (data from 2026-12-19 11:05 AM PT)
-Shows: 940 -> 933   Venues: 122 -> 107
+VENUE CLEANUP REPORT (data from 2026-12-20 11:18 AM PT)
+Shows: 943 -> 936   Venues: 123 -> 108
 
 == MERGED VENUES (10) ==
 Shown as: KEPT NAME | city   <=   name that was folded into it
@@ -24,12 +24,13 @@ Shoreline Amphitheater | Mountain View   <=   Shoreline Amphtheater (Mountain Vi
 UC Theater | Berkeley   <=   UC THeater (Berkeley, 1 shows)
       why: same name after fixing case/punctuation/St.-Street
 
-== CITY FIXES (8) ==
+== CITY FIXES (9) ==
 924 Gilman Street [2027-01-17]: San Francisco -> Berkeley (locked)
 924 Gilman Street [2027-01-28]: San Francisco -> Berkeley (locked)
 924 Gilman Street [2027-02-14]: San Francisco -> Berkeley (locked)
 Albanyu -> Albany (typo)
 Daily City -> Daly City (typo)
+Meno Park -> Menlo Park (typo)
 Oakkland -> Oakland (typo)
 Sebastorpl -> Sebastopol (typo)
 
