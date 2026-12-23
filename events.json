@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated_at": "2026-12-22 12:49 PM PT",
-    "event_count": 950,
+    "updated_at": "2026-12-23 12:38 PM PT",
+    "event_count": 945,
     "week_count": 26,
     "weeks": [
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
         "label": "Dec 21–27, 2026",
-        "count": 29
+        "count": 24
       },
       {
         "start": "2026-12-28",
@@ -164,8 +164,8 @@
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 29,
-        "first_date": "2026-12-22",
+        "events": 24,
+        "first_date": "2026-12-23",
         "last_date": "2026-12-27"
       },
       {
@@ -321,61 +321,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-12-22",
-      "day": "Tue Dec 22",
-      "venue": "Bottom of the Hill",
-      "city": "San Francisco",
-      "artists": "Hooks, Greasy Gills, Ultra Sounds",
-      "details": "a/a $15 8pm/8:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.bottomofthehill.com/",
-      "id": "57f1c51a0853"
-    },
-    {
-      "date": "2026-12-22",
-      "day": "Tue Dec 22",
-      "venue": "Brick and Mortar",
-      "city": "San Francisco",
-      "artists": "Send Help, Ortoliths, Torpedo Wharf",
-      "details": "a/a (under 21 plus $5) ^",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.brickandmortarmusic.com/",
-      "id": "9d624dfd4e5c"
-    },
-    {
-      "date": "2026-12-22",
-      "day": "Tue Dec 22",
-      "venue": "Ivy Room",
-      "city": "Albany",
-      "artists": "Ryan Macneill & The Bid Deal",
-      "details": "21+ $10 7pm/7:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://ivyroom.com/",
-      "id": "30d0b7d6ca44"
-    },
-    {
-      "date": "2026-12-22",
-      "day": "Tue Dec 22",
-      "venue": "Knockout",
-      "city": "San Francisco",
-      "artists": "Kim Font, Ringlet, Bad Decade, Chess",
-      "details": "21+ $10 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theknockoutsf.com/",
-      "id": "338c8b0d9e09"
-    },
-    {
-      "date": "2026-12-22",
-      "day": "Tue Dec 22",
-      "venue": "San Jose Civic Center",
-      "city": "San Jose",
-      "artists": "Dave Koz & Friends",
-      "details": "5+ 8pm #",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://sanjosetheaters.org/theaters/san-jose-civic/",
-      "id": "61bc95bb8406"
-    },
     {
       "date": "2026-12-23",
       "day": "Wed Dec 23",

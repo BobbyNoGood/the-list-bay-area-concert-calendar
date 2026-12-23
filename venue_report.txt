@@ -1,5 +1,5 @@
-VENUE CLEANUP REPORT (data from 2026-12-22 12:49 PM PT)
-Shows: 957 -> 950   Venues: 138 -> 123
+VENUE CLEANUP REPORT (data from 2026-12-23 12:38 PM PT)
+Shows: 952 -> 945   Venues: 138 -> 123
 
 == MERGED VENUES (10) ==
 Shown as: KEPT NAME | city   <=   name that was folded into it
@@ -17,7 +17,7 @@ Ivy Room | Albany   <=   Ivy Roomm (Albany, 1 shows)
       why: spelling typo (94% alike)
 Neck of the Woods | San Francisco   <=   Neck Of The Woods (San Francisco, 1 shows)
       why: same name after fixing case/punctuation/St.-Street
-San Jose Civic | San Jose   <=   San Jose Civic Center (San Jose, 3 shows)
+San Jose Civic | San Jose   <=   San Jose Civic Center (San Jose, 2 shows)
       why: same name, only a generic word added (center)
 Shoreline Amphitheater | Mountain View   <=   Shoreline Amphtheater (Mountain View, 2 shows)
       why: spelling typo (98% alike)
@@ -50,11 +50,11 @@ CHECK: '924 Gilman Street' (Berkeley, 22 shows) vs 'Gilman Brewery Company' (Ber
 CHECK: 'Above DNA Lounge' (San Francisco, 1 shows) vs 'DNA Lounge' (San Francisco, 13 shows) - one name is inside the other
 CHECK: 'Catalyst' (Santa Cruz, 19 shows) vs 'Catalyst Atrium' (Santa Cruz, 8 shows) - one name is inside the other
 CHECK: 'Catalyst' (Santa Cruz, 19 shows) vs 'Catalyst Upstairs' (Santa Cruz, 4 shows) - one name is inside the other
-CHECK: 'Civic Auditorium' (San Jose, 1 shows) vs 'San Jose Civic' (San Jose, 4 shows) - one name is inside the other
+CHECK: 'Civic Auditorium' (San Jose, 1 shows) vs 'San Jose Civic' (San Jose, 3 shows) - one name is inside the other
 CHECK: 'No Label Gallery' (Oakland, 1 shows) vs 'No Label Gallery 5891 San Pablo' (Oakland, 1 shows) - one name is inside the other
 SAME NAME, DIFFERENT CITY: 'Civic Auditorium' (San Jose, 1 shows) vs 'Civic Auditorium' (San Francisco, 12 shows)
 SAME NAME, DIFFERENT CITY: 'Ivy Room' (Albanu, 2 shows) vs 'Ivy Roomm' (Albany, 1 shows)
-SAME NAME, DIFFERENT CITY: 'Ivy Room' (Albany, 48 shows) vs 'Ivy Room' (Albanu, 2 shows)
+SAME NAME, DIFFERENT CITY: 'Ivy Room' (Albany, 47 shows) vs 'Ivy Room' (Albanu, 2 shows)
 SAME NAME, DIFFERENT CITY: 'Somewhere' (San Geronimo, 1 shows) vs 'Somewhere' (San Francisco, 1 shows)
 SAME NAME, DIFFERENT CITY: 'Warriors Stadium' (San Francisco, 4 shows) vs 'Warriors Stadium' (S.F, 1 shows)
 
@@ -72,7 +72,7 @@ Independent|San Francisco  ->  SF Independent (80 shows)
 Masonic|San Francisco  ->  The Masonic (10 shows)
 Pavilion|Concord  ->  Concord Pavilion (1 shows)
 Planetarium|Richmond  ->  Richmond Planetarium (2 shows)
-San Jose Civic|San Jose  ->  San Jose Civic Center (4 shows)
+San Jose Civic|San Jose  ->  San Jose Civic Center (3 shows)
 Warriors Stadium|San Francisco  ->  Chase Center (4 shows)
 NOT FOUND (no shows right now): Fox Theater|Redwood City
 NOT FOUND (no shows right now): Frost Amphitheater|Stanford
