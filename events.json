@@ -1,26 +1,26 @@
 {
   "meta": {
-    "updated_at": "2026-12-23 12:38 PM PT",
-    "event_count": 945,
+    "updated_at": "2026-12-24 12:37 PM PT",
+    "event_count": 944,
     "week_count": 26,
     "weeks": [
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
         "label": "Dec 21–27, 2026",
-        "count": 24
+        "count": 20
       },
       {
         "start": "2026-12-28",
         "end": "2027-01-03",
         "label": "Dec 28, 2026–Jan 3, 2027",
-        "count": 57
+        "count": 58
       },
       {
         "start": "2027-01-04",
         "end": "2027-01-10",
         "label": "Jan 4–10, 2027",
-        "count": 45
+        "count": 46
       },
       {
         "start": "2027-01-11",
@@ -50,7 +50,7 @@
         "start": "2027-02-08",
         "end": "2027-02-14",
         "label": "Feb 8–14, 2027",
-        "count": 57
+        "count": 58
       },
       {
         "start": "2027-02-15",
@@ -164,20 +164,20 @@
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 24,
-        "first_date": "2026-12-23",
+        "events": 20,
+        "first_date": "2026-12-24",
         "last_date": "2026-12-27"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.1.html",
-        "events": 57,
+        "events": 58,
         "first_date": "2026-12-28",
         "last_date": "2027-01-03"
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.2.html",
-        "events": 45,
-        "first_date": "2027-01-06",
+        "events": 46,
+        "first_date": "2027-01-05",
         "last_date": "2027-01-10"
       },
       {
@@ -206,7 +206,7 @@
       },
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.7.html",
-        "events": 57,
+        "events": 58,
         "first_date": "2027-02-08",
         "last_date": "2027-02-14"
       },
@@ -321,72 +321,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-12-23",
-      "day": "Wed Dec 23",
-      "venue": "Black Cat",
-      "city": "San Francisco",
-      "artists": "Miss Faye Carol",
-      "details": "a/a $15.50 7pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://blackcatsf.com/",
-      "id": "40921c564de5"
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wed Dec 23",
-      "venue": "Bottom of the Hill",
-      "city": "San Francisco",
-      "artists": "Swingin' Utters, Western Addiction, Seized Up, dj Nate",
-      "details": "21+ $25 7:30pm/8:30pm @ (sold out)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.bottomofthehill.com/",
-      "id": "0e0b5cf623da"
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wed Dec 23",
-      "venue": "Chapel",
-      "city": "San Francisco",
-      "artists": "Fabulous Bud E. Luv, Lady Oflo",
-      "details": "a/a $37.26 7pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://thechapelsf.com/",
-      "id": "c5624db6a553"
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wed Dec 23",
-      "venue": "SF Independent",
-      "city": "San Francisco",
-      "artists": "Ray And Paul",
-      "details": "a/a $34.01 7:30pm/8pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://theindependentsf.com/",
-      "id": "a9ccfac87a99"
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wed Dec 23",
-      "venue": "Luther Burbank Center",
-      "city": "Santa Rosa",
-      "artists": "Dave Koz & Friends",
-      "details": "a/a 6:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Dave+Koz+%26+Friends+Luther+Burbank+Center+Santa+Rosa+Wed+Dec+23+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "097b2ceaeeae"
-    },
-    {
-      "date": "2026-12-23",
-      "day": "Wed Dec 23",
-      "venue": "Napa Music Hall",
-      "city": "Napa",
-      "artists": "Dose Of Pure Energy, Doctor Knoxious, dj Flip",
-      "details": "21+ free 6pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://www.google.com/search?q=Dose+Of+Pure+Energy+Napa+Music+Hall+Napa+Wed+Dec+23+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "480c70ceb43e"
-    },
     {
       "date": "2026-12-24",
       "day": "Thu Dec 24",
@@ -534,6 +468,17 @@
     {
       "date": "2026-12-27",
       "day": "Sun Dec 27",
+      "venue": "924 Gilman Street",
+      "city": "Berkeley",
+      "artists": "Persephone, Bitchfit, Science Team",
+      "details": "a/a 6:30pm/7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://www.924gilman.org/",
+      "id": "40db214d7ae0"
+    },
+    {
+      "date": "2026-12-27",
+      "day": "Sun Dec 27",
       "venue": "Bottom of the Hill",
       "city": "San Francisco",
       "artists": "Secret Emchy Society, Devoted Fans, Funeral Cake, Sweetwater Black, Strange Cities, Sunday Artist, Mark Eitzel, Indianna Hale, Cowboy Beauty Queen, Lost Puppy Forever",
@@ -564,6 +509,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
       "link": "https://gamh.com/",
       "id": "4781d9884373"
+    },
+    {
+      "date": "2026-12-27",
+      "day": "Sun Dec 27",
+      "venue": "Hopmonk",
+      "city": "Sebastopol",
+      "artists": "Ben Morrison, Wolf Jett, David Luning, Devin Ruddick, Erika Tietjen, Jimbo Scott, Jon Tyson, Kiva Schweig, Sarah Larkin",
+      "details": "a/a $31.71 5pm/6pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
+      "link": "https://www.google.com/search?q=Ben+Morrison+Hopmonk+Sebastopol+Sun+Dec+27+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "d94b72e5997c"
     },
     {
       "date": "2026-12-27",
@@ -619,6 +575,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://www.google.com/search?q=Lemon+Twigs+Hopmonk+Sebastopol+Tue+Dec+29+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "21d98b89a439"
+    },
+    {
+      "date": "2026-12-29",
+      "day": "Tue Dec 29",
+      "venue": "Yoshi's",
+      "city": "Oakland",
+      "artists": "Boney James",
+      "details": "21+",
+      "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
+      "link": "https://www.google.com/search?q=Boney+James+Yoshi%27s+Oakland+Tue+Dec+29+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "f54a49b86f08"
     },
     {
       "date": "2026-12-30",
@@ -1218,6 +1185,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.1.html",
       "link": "https://staygolddeli.com/",
       "id": "904b45bfc46f"
+    },
+    {
+      "date": "2027-01-05",
+      "day": "Tue Jan 5",
+      "venue": "Peacock Lounge",
+      "city": "San Francisco",
+      "artists": "Roselit Bone, Whateverglades, Levi Thomas",
+      "details": "a/a $15 7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.2.html",
+      "link": "https://www.google.com/search?q=Roselit+Bone+Peacock+Lounge+San+Francisco+Tue+Jan+5+-site%3Aticketmaster.com+-site%3Alivenation.com",
+      "id": "751a7af5410c"
     },
     {
       "date": "2027-01-06",
@@ -4698,6 +4676,17 @@
       "source": "http://www.foopee.com/punk/the-list/by-date.7.html",
       "link": "https://theindependentsf.com/",
       "id": "dfe3d4262f5c"
+    },
+    {
+      "date": "2027-02-11",
+      "day": "Thu Feb 11",
+      "venue": "Ivy Room",
+      "city": "Albany",
+      "artists": "Eggcorn, Louiza, Midheaven",
+      "details": "21+ $23.48 7pm/7:30pm (Becky'S 40th Birthday)",
+      "source": "http://www.foopee.com/punk/the-list/by-date.7.html",
+      "link": "https://ivyroom.com/",
+      "id": "82ddbbd094ac"
     },
     {
       "date": "2027-02-11",
