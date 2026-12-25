@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-24 12:37 PM PT",
-    "event_count": 944,
-    "week_count": 26,
+    "updated_at": "2026-12-25 12:31 PM PT",
+    "event_count": 945,
+    "week_count": 27,
     "weeks": [
       {
         "start": "2026-12-21",
@@ -159,6 +159,12 @@
         "end": "2027-06-20",
         "label": "Jun 14–20, 2027",
         "count": 9
+      },
+      {
+        "start": "2027-06-21",
+        "end": "2027-06-27",
+        "label": "Jun 21–27, 2027",
+        "count": 1
       }
     ],
     "source_pages": [
@@ -317,6 +323,12 @@
         "events": 9,
         "first_date": "2027-06-15",
         "last_date": "2027-06-20"
+      },
+      {
+        "url": "http://www.foopee.com/punk/the-list/by-date.26.html",
+        "events": 1,
+        "first_date": "2027-06-23",
+        "last_date": "2027-06-23"
       }
     ]
   },
@@ -10734,6 +10746,17 @@
       "address": "19th Avenue",
       "link": "https://www.google.com/search?q=E-40+Stern+Grove++Sun+Jun+20+-site%3Aticketmaster.com+-site%3Alivenation.com",
       "id": "dcb227f39a33"
+    },
+    {
+      "date": "2027-06-23",
+      "day": "Wed Jun 23",
+      "venue": "Kilowatt",
+      "city": "San Francisco",
+      "artists": "Vlad Holiday",
+      "details": "21+ $24.72 7pm",
+      "source": "http://www.foopee.com/punk/the-list/by-date.26.html",
+      "link": "https://kilowattbar.com/",
+      "id": "1abd3ebd2016"
     }
   ]
 }
