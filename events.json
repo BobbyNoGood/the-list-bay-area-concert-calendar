@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated_at": "2026-12-25 12:31 PM PT",
-    "event_count": 945,
+    "updated_at": "2026-12-26 11:24 AM PT",
+    "event_count": 942,
     "week_count": 27,
     "weeks": [
       {
         "start": "2026-12-21",
         "end": "2026-12-27",
         "label": "Dec 21–27, 2026",
-        "count": 20
+        "count": 17
       },
       {
         "start": "2026-12-28",
@@ -170,8 +170,8 @@
     "source_pages": [
       {
         "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
-        "events": 20,
-        "first_date": "2026-12-24",
+        "events": 17,
+        "first_date": "2026-12-25",
         "last_date": "2026-12-27"
       },
       {
@@ -333,40 +333,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-12-24",
-      "day": "Thu Dec 24",
-      "venue": "Castro",
-      "city": "San Francisco",
-      "artists": "San Francisco Gay Men's Chorus (3 shows)",
-      "details": "a/a $48 2:30pm/3pm, 5pm/5:30pm and 7:30pm/8pm shows",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://castrotheatre.com/",
-      "id": "a7e14c670fb1"
-    },
-    {
-      "date": "2026-12-24",
-      "day": "Thu Dec 24",
-      "venue": "Great American Music Hall",
-      "city": "San Francisco",
-      "artists": "Oakland Interfaith Gospel Choir (two shows)",
-      "details": "a/a $22/$25 6pm/7pm and 9pm/9:30pm",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "link": "https://gamh.com/",
-      "id": "4e7967c60d41"
-    },
-    {
-      "date": "2026-12-24",
-      "day": "Thu Dec 24",
-      "venue": "Long Haul",
-      "city": "Berkeley",
-      "artists": "Sincerely Yours, Pighati Owen Dempsey, CJ Lawrence, Vomit Kid",
-      "details": "a/a 6pm donation (open mic)",
-      "source": "http://www.foopee.com/punk/the-list/by-date.0.html",
-      "address": "3124 Shattuck Ave.",
-      "link": "https://www.google.com/search?q=Sincerely+Yours+Long+Haul+Berkeley+Thu+Dec+24+-site%3Aticketmaster.com+-site%3Alivenation.com",
-      "id": "2682673a9f1d"
-    },
     {
       "date": "2026-12-25",
       "day": "Fri Dec 25",
